@@ -94,96 +94,105 @@ _*Note: The project scope may be altered through the evaluation of the project f
 
 ### Project Objectives
 Below are a set of core, expected system requirements, translated from the description that the client had given us in our first meeting.  
-|    Functional requirements:      |     |                                                                                                                                      
-| --- | --- |  
-|    1.                  |    Overall System: |                                                                                                             
-|    1.1                 |    The system infrastructure must run on a Windows PC. |                                                                                    
-|    1.2                 |    The system must be accessible to users through most mobile devices.|                                                              
-|    1.3                 |    The system software must be released on GPL or another open-source license. |                                                          
-|    1.4                 |    The system must be able to handle requests from 500 or more users at one time. |                                                       
-|    1.5                 |    The system must have a database. |                                                                                                       
-|    1.6                 |    The system must have a page with higher user privileges for judges. |                                                                  
-|    1.7                 |    The system must have secure login credentials for judges. |                                                                              
-|    1.8                 |    The system must have a page with view only privileges for audience members. |                                                          
-|    1.9                 |    The system must run in real-time. |                                                                                                      
-|                        |         |                                                                                                                                  
-|    2.                  |    Database Functionality: |  
-|    2.1                 |    The system must store the list of teams. |  
-|    2.2                 |    The system must be able to store input from a judge. |  
-|    2.3                 |    The system must be able to update correct answer scores for each team. |  
-|    2.4                 |    The system must be able to update incorrect answer scores for each team. |  
-|    2.5                 |    The system must be able to update number of passes for each team. |  
-|    2.6                 |    The system must organise teams by their correct answer scores, minus incorrect  answer scores, numerically.  |
-|    2.7                           |    The system must organise teams alphabetically by name.                                                                                 |
-|    2.8                           |    The system must be able to search for a specified team and display the   correct scores for that team.                                 |
-|    2.9                           |    The system must be able to access all teams and their scores   simultaneously.                                                         |
-|    2.10                          |    The system must store login IDs for judges.                                                                                            |
-|    2.11                          |    The system must store passwords for judges.                                                                                            |
-|    2.12                          |    The system must give edit privileges to judges when they input the   correct login ID and password combination.                        |
-|                                  |                                                                                                                                           |
-|    3.                            |    Interface Functionality:                                                                                                               |
-|    3.1                           |    The system must have text box inputs for:                                                                                              |
-|      3.1.1                       |    Judge login ID.                                                                                                                        |
-|      3.1.2                       |    Judge login password.                                                                                                                  |
-|      3.1.3                       |    Search for team.                                                                                                                       |
-|    3.2                           |    The system must have a submit button that sends the data from the text   boxes to the database.                                        |
-|    3.3                           |    The system must return a searched team when the team name is entered   correctly.                                                      |
-|      3.3.1                       |    The system must be able to search without case-sensitivity.                                                                            |
-|      3.3.2                       |    The system must display an error message under the text box when the   input returns no results.                                       |
-|    3.4                           |    The system must display the following upon returning a team:                                                                           |
-|      3.4.1                       |    The team name.                                                                                                                         |
-|      3.4.2                       |    The team’s numerical position on the leaderboard (i.e. 1st,   2nd etc).                                                                |
-|      3.4.3                       |    The team’s scores.                                                                                                                     |
-|    3.5                           |    The system must have input buttons for judges as follows:                                                                              |
-|      3.5.1                       |    A ‘correct’ button.                                                                                                                    |
-|      3.5.2                       |    An ‘incorrect’ button.                                                                                                                 |
-|      3.5.3                       |    A ‘pass’ button.                                                                                                                       |
-|      3.5.4                       |    Buttons must be time-delayed so the judge must hold the button down for   at least 2 seconds before input is sent to the database.     |
-|      3.5.5                       |    Buttons must display a confirmation when data is sent to the   database.                                                               |
-|      3.5.6                       |    Buttons must deactivate when data is sent.                                                                                             |
-|      3.5.7                       |    Buttons must reactivate when the user lifts their finger/cursor off   the button.                                                      |
-|    3.6                           |    The system must display all of the teams’ scores on a   leaderboard.                                                                   |
-|      3.6.1                       |    The system must show the scores in a graphical format (bars).                                                                          |
-|                                  |                                                                                                                                           |
-|                                  |    Non-functional requirements:                                                                                                           |
-|    1.                            |    The system must be robust and maintainable.                                                                                            |
-|    2.                            |    The system must be well documented, to allow another team to continue   working on it if necessary.                                    |
-|    3.                            |    The system must be easy to use.                                                                                                        |
-|    4.                            |    The system must be scalable.                                                                                                           |
-Stakeholders
-Name 	Position 	Internal/External 	Project Role 	Contact Information 
-Robin Hankin 	Senior Lecturer in Mathematical Sciences at AUT 	Internal 	Client 	robin.hankin@aut.ac.nz 
-Kerri Spooner 	Senior Lecturer in Mathematical Sciences at AUT 	Internal 	Client 	kspooner@aut.ac.nz 
-MATHEX Spectators 	Spectators at MATHEX competitions 	External 	Product Users 	N/A 
-MATHEX Contestants 	Students competing in MATHEX competitions 	External 	Product Users 	N/A 
-MATHEX Judges 	Judges for MATHEX competitions 	External 	Product Users 	N/A 
-Nikola Kasabov	Professor of Computer Science and Director KEDRI	Internal	Project Supervisor	nkasabov@aut.ac.nz
- 
-Akshay Raj Gollahalli	Teaching Assistant at Auckland University of Technology	Internal	Technical Advisor	akshay.gollahalli@aut.ac.nz 
-Stephen Thorpe 	Head of External Relations and Development for the School of Computer and Mathematical Sciences at AUT. 	Internal 	Project Moderator 	sthorpe@aut.ac.nz 
-Auckland Mathematics Association 	Professional Association for Auckland Mathematics Teachers. 	External 	Sponsor 	027 203 4479 
-AUT 	Auckland University of Technology. 	Internal 	Sponsor 	09 921 9999 
-Alex Lu 	AUT BCIS Student 	Internal 	Team Member 	xvh7419@aut.ac.nz 
-Hayley Cleverdon 	AUT BCIS Student 	Internal 	Team Member 	hayleycleverdon@gmail.com 
-Vinicius Alves Ferreira  	AUT BCIS Student 	Internal 	Team Member 	Vini.vaf92@gmail.com 
-Seung-Kyu Jin 	AUT BCIS Student 	Internal 	Team Member 	sk.jin@live.com 
-Karanjit Gahunia 	AUT BCIS Student 	Internal 	Team Member 	karanjit.gahunia@gmail.com 
-Project Approach
-Methodology
-Feature Driven Development (FDD) is an agile and adaptive methodology that covers the design and build phases of the software development process. It is highly iterative and is tailored towards projects that expect rapid change during development and that are focused on what the client values. FDD consists of iterations that take requested features individually, then plan, design and build them.  
-Feature Driven Development 
-Feature Driven Development consists of 5 steps, the final two steps are repeated for the lifetime of the system’s design and build phase, the steps are listed below. 
 
-Develop an Overall Model: This step assumes the scope, context and requirements of the system are known, and therefore some documented requirements should already exist. During this step the team will “walkthrough” the system with a high-level description and begin to break down the project into domains to be modelled. (Abrahamsson, Salo, Ronkainen & Warsta, 2002) We will also complete a UML diagram of the expected system so that classes are identified. In our case, these will likely be individual scripts. During this stage a rough concept of the visual design will be completed. 
+Functional requirements: | -  
+ --- | ---    
+ --- | **Overall System:**  
+1.1 | The system infrastructure must run on a Windows PC.  
+1.2 | The system must be accessible to users through most mobile devices.  
+1.3 | The system software must be released on GPL or another open-source license.  
+1.4 | The system must be able to handle requests from 500 or more users at one time.  
+1.5 | The system must have a database.  
+1.6 | The system must have a page with higher user privileges for judges.    
+1.7 | The system must have secure login credentials for judges.  
+1.8 | The system must have a page with view only privileges for audience members.  
+1.9 | The system must run in real-time.  
+ --- | ---  
+ --- | **Database Functionality:**  
+2.1 | The system must store the list of teams.  
+2.2 | The system must be able to store input from a judge.  
+2.3 | The system must be able to update correct answer scores for each team.  
+2.4 | The system must be able to update incorrect answer scores for each team.  
+2.5 | The system must be able to update number of passes for each team.  
+2.6 | The system must organise teams by their correct answer scores, minus incorrect  answer scores, numerically.  
+2.7 | The system must organise teams alphabetically by name.  
+2.8 | The system must be able to search for a specified team and display the correct scores for that team.  
+2.9 | The system must be able to access all teams and their scores simultaneously.  
+2.10 | The system must store login IDs for judges.  
+2.11 | The system must store passwords for judges.  
+2.12 | The system must give edit privileges to judges when they input the correct login ID and password combination.  
+ --- | ---  
+ --- | **Interface Functionality:**  
+3.1 | The system must have text box inputs for:  
+3.1.1 | Judge login ID.  
+3.1.2 | Judge login password.  
+3.1.3 | Search for team.  
+3.2 | The system must have a submit button that sends the data from the text boxes to the database.  
+3.3 | The system must return a searched team when the team name is entered correctly.  
+3.3.1 | The system must be able to search without case-sensitivity.  
+3.3.2 | The system must display an error message under the text box when the input returns no results.  
+3.4  | The system must display the following upon returning a team:  
+3.4.1 | The team name.  
+3.4.2 | The team’s numerical position on the leaderboard (i.e. 1st, 2nd etc).  
+3.4.3 | The team’s scores.  
+3.5 | The system must have input buttons for judges as follows:  
+3.5.1 | A ‘correct’ button.  
+3.5.2 | An ‘incorrect’ button.  
+3.5.3 | A ‘pass’ button.  
+3.5.4 | Buttons must be time-delayed so the judge must hold the button down for at least 2 seconds before input is sent to the database.  
+3.5.5 | Buttons must display a confirmation when data is sent to the database.  
+3.5.6 | Buttons must deactivate when data is sent.  
+3.5.7 | Buttons must reactivate when the user lifts their finger/cursor off the button.  
+3.6 | The system must display all of the teams’ scores on a leaderboard.  
+3.6.1 | The system must show the scores in a graphical format (bars).  
+ --- | ---  
+ --- | **Non-functional requirements:**  
+1 | The system must be robust and maintainable.  
+2 | The system must be well documented, to allow another team to continue working on it if necessary.  
+3 | The system must be easy to use.  
+4 | The system must be scalable.  
+5 | The system must display the AUT logo on the interface at all times where possible.   
 
-Build a Features List: Once the domains are modelled, we will be able to build a comprehensive list of features that are valuable to the client (Abrahamsson et al., 2002). These will be Minimal Marketable features. Any major features that will take longer than 2 weeks to complete are further broken down into smaller features or feature sets, and written up as user stories. And the end of this step we will have the client and our supervisor review these for validity and completeness. 
 
-Plan by Feature: With a completed features list, we will then organise the features into a sequence per their dependencies and priority. The classes identified in the model will be assigned to team members and milestones for feature completion will be set so that we can report these to the client (Abrahamsson et al., 2002).  We also want to adopt Kanban’s workload control, by setting a limit on how many features may be in progress at any one time, to ensure that a balanced workflow is achieved (J. Buchan, personal communication, April, 2016). 
+### Stakeholders
+Name | Position | Internal/External | Project Role | Contact Information  
+ --- | --- | --- | --- | ---  
+Robin Hankin | Senior Lecturer in Mathematical Sciences at AUT | Internal | Client | robin.hankin@aut.ac.nz  
+Kerri Spooner |Senior Lecturer in Mathematical Sciences at AUT | Internal | Client | kspooner@aut.ac.nz  
+MATHEX Spectators | Spectators at MATHEX competitions | External | Product Users | N/A  
+MATHEX Contestants | Students competing in MATHEX competitions | External | Product Users | N/A  
+MATHEX Judges | Judges for MATHEX competitions | External | Product Users | N/A  
+Nikola Kasabov | Professor of Computer Science and Director KEDRI | Internal | Project Supervisor | nkasabov@aut.ac.nz  
+Akshay Raj Gollahalli | Teaching Assistant at Auckland University of Technology	| Internal | Technical Advisor | akshay.gollahalli@aut.ac.nz  
+Stephen Thorpe | Head of External Relations and Development for the School of Computer and Mathematical Sciences at AUT | 	Internal | Project Moderator | sthorpe@aut.ac.nz  
+Auckland Mathematics Association | Professional Association for Auckland Mathematics Teachers | External | Sponsor | 027 203 4479  
+AUT | Auckland University of Technology | Internal | Sponsor | 09 921 9999  
+Alex Lu | AUT BCIS Student | Internal | Team Member | xvh7419@aut.ac.nz  
+Hayley-Belle Cleverdon | AUT BCIS Student | Internal | Team Member | hayleycleverdon@gmail.com  
+Vinicius Alves Ferreira | AUT BCIS Student | Internal | Team Member | vini.vaf92@gmail.com  
+Seung-Kyu Jin | AUT BCIS Student | Internal | Team Member | sk.jin@live.com  
+Karanjit Gahunia | AUT BCIS Student | Internal | Team Member | karanjit.gahunia@gmail.com  
 
-Design and Build by Feature: A small number of features is selected to be designed, any features that rely on visual design will be fully designed and clear, so that it is ready for the build process. Each feature will have a high-level description of how it should work, so that during coding, clear steps may be followed.  
+
+## Project Approach  
+# Methodology  
+
+**Feature Driven Development (FDD)** is an agile and adaptive methodology that covers the design and build phases of the software development process. It is highly iterative and is tailored towards projects that expect rapid change during development and that are focused on what the client values. FDD consists of iterations that take requested features individually, then plan, design and build them.  
+
+**Feature Driven Development**  
+Feature Driven Development consists of 5 steps, the final two steps are repeated for the lifetime of the system’s design and build phase, the steps are listed below.  
+
+**Develop an Overall Model:** This step assumes the scope, context and requirements of the system are known, and therefore some documented requirements should already exist. During this step the team will “walkthrough” the system with a high-level description and begin to break down the project into domains to be modelled. (Abrahamsson, Salo, Ronkainen & Warsta, 2002) We will also complete a UML diagram of the expected system so that classes are identified. In our case, these will likely be individual scripts. During this stage a rough concept of the visual design will be completed.  
+
+**Build a Features List:** Once the domains are modelled, we will be able to build a comprehensive list of features that are valuable to the client (Abrahamsson et al., 2002). These will be Minimal Marketable features. Any major features that will take longer than 2 weeks to complete are further broken down into smaller features or feature sets, and written up as user stories. And the end of this step we will have the client and our supervisor review these for validity and completeness.  
+
+**Plan by Feature:** With a completed features list, we will then organise the features into a sequence per their dependencies and priority. The classes identified in the model will be assigned to team members and milestones for feature completion will be set so that we can report these to the client (Abrahamsson et al., 2002).  We also want to adopt Kanban’s workload control, by setting a limit on how many features may be in progress at any one time, to ensure that a balanced workflow is achieved (J. Buchan, personal communication, April, 2016).  
+
+**Design and Build by Feature:** A small number of features is selected to be designed, any features that rely on visual design will be fully designed and clear, so that it is ready for the build process. Each feature will have a high-level description of how it should work, so that during coding, clear steps may be followed.  
 
 Once the design for a feature is complete, the assigned developer builds it and tests it for functionality. It can be removed from the workflow once it passes the user story requirement. 
-These processes are iterative, and may be repeated on the same feature once it is built, should changes be needed or requested (Abrahamsson et al., 2002). 
+These processes are iterative, and may be repeated on the same feature once it is built, should changes be needed or requested (Abrahamsson et al., 2002).  
+
 FDD has a set of specific roles, we have elected to use a selection of these roles, customising for our project’s needs regarding complexity and considering the size of our team. The roles, adapted from Palmer and Felsing’s (2002) list are below. 
 
 Project Manager: Administrative leader of the project. Aids the team by shielding them from outside distractions and provide the working conditions. The Project Manager is responsible for arranging meetings (time and location), the team’s budget, as well as communicating with people who hold no stakes in the project, should there be a situation in which information is required. This project manager differs slightly from the traditional FDD manager, as we do not have control over all project costs or the schedule. 

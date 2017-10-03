@@ -97,7 +97,7 @@ Below are a set of core, expected system requirements, translated from the descr
 
 Functional requirements: | -  
  --- | ---    
- --- | **Overall System:**  
+ | **Overall System:**  
 1.1 | The system infrastructure must run on a Windows PC.  
 1.2 | The system must be accessible to users through most mobile devices.  
 1.3 | The system software must be released on GPL or another open-source license.  
@@ -107,8 +107,8 @@ Functional requirements: | -
 1.7 | The system must have secure login credentials for judges.  
 1.8 | The system must have a page with view only privileges for audience members.  
 1.9 | The system must run in real-time.  
- --- | ---  
- --- | **Database Functionality:**  
+ --- | ---   
+ | **Database Functionality:**  
 2.1 | The system must store the list of teams.  
 2.2 | The system must be able to store input from a judge.  
 2.3 | The system must be able to update correct answer scores for each team.  
@@ -122,7 +122,7 @@ Functional requirements: | -
 2.11 | The system must store passwords for judges.  
 2.12 | The system must give edit privileges to judges when they input the correct login ID and password combination.  
  --- | ---  
- --- | **Interface Functionality:**  
+ | **Interface Functionality:**  
 3.1 | The system must have text box inputs for:  
 3.1.1 | Judge login ID.  
 3.1.2 | Judge login password.  
@@ -145,8 +145,8 @@ Functional requirements: | -
 3.5.7 | Buttons must reactivate when the user lifts their finger/cursor off the button.  
 3.6 | The system must display all of the teams’ scores on a leaderboard.  
 3.6.1 | The system must show the scores in a graphical format (bars).  
- --- | ---  
- --- | **Non-functional requirements:**  
+ --- | ---
+ | **Non-functional requirements:**  
 1 | The system must be robust and maintainable.  
 2 | The system must be well documented, to allow another team to continue working on it if necessary.  
 3 | The system must be easy to use.  
@@ -174,8 +174,8 @@ Seung-Kyu Jin | AUT BCIS Student | Internal | Team Member | sk.jin@live.com
 Karanjit Gahunia | AUT BCIS Student | Internal | Team Member | karanjit.gahunia@gmail.com  
 
 
-## Project Approach  
-# Methodology  
+# Project Approach  
+## Methodology  
 
 **Feature Driven Development (FDD)** is an agile and adaptive methodology that covers the design and build phases of the software development process. It is highly iterative and is tailored towards projects that expect rapid change during development and that are focused on what the client values. FDD consists of iterations that take requested features individually, then plan, design and build them.  
 
@@ -195,193 +195,180 @@ These processes are iterative, and may be repeated on the same feature once it i
 
 FDD has a set of specific roles, we have elected to use a selection of these roles, customising for our project’s needs regarding complexity and considering the size of our team. The roles, adapted from Palmer and Felsing’s (2002) list are below. 
 
-Project Manager: Administrative leader of the project. Aids the team by shielding them from outside distractions and provide the working conditions. The Project Manager is responsible for arranging meetings (time and location), the team’s budget, as well as communicating with people who hold no stakes in the project, should there be a situation in which information is required. This project manager differs slightly from the traditional FDD manager, as we do not have control over all project costs or the schedule. 
+**Project Manager:** Administrative leader of the project. Aids the team by shielding them from outside distractions and provide the working conditions. The Project Manager is responsible for arranging meetings (time and location), the team’s budget, as well as communicating with people who hold no stakes in the project, should there be a situation in which information is required. This project manager differs slightly from the traditional FDD manager, as we do not have control over all project costs or the schedule. 
 
-Chief Architect: Lead designer, is responsible for the overall design of the system and meeting with the team to discuss design decisions. Any design issues are the final say of the Chief Architect. 
+**Chief Architect:** Lead designer, is responsible for the overall design of the system and meeting with the team to discuss design decisions. Any design issues are the final say of the Chief Architect. 
 
-Development Manager: Leads daily development activities, delegates tasks when needed and resolves team conflicts. Additionally, the Development Manager is responsible for any resourcing issues. 
+**Development Manager:** Leads daily development activities, delegates tasks when needed and resolves team conflicts. Additionally, the Development Manager is responsible for any resourcing issues. 
 
-Build Engineer: Sets up, maintains and runs the build process. The Build Engineer also manages version control and publishing of documentation. 
+**Build Engineer:** Sets up, maintains and runs the build process. The Build Engineer also manages version control and publishing of documentation. 
 
-Programmer: Is not specific to FDD, but is rather an amalgamation of several roles that may or may not be needed. All team members may be programmers, if the feature list allows for it, or there may only be one, quite simply, a programmer builds the system in code. 
+**Programmer:** Is not specific to FDD, but is rather an amalgamation of several roles that may or may not be needed. All team members may be programmers, if the feature list allows for it, or there may only be one, quite simply, a programmer builds the system in code. 
 
-Tester: Verifies the system is meeting the requirements outlined, this task will be taken on by all programmers. 
+**Tester:** Verifies the system is meeting the requirements outlined, this task will be taken on by all programmers. 
 
-Technical Writer: FDD calls for user documentation, but any edits to planning documentation, meeting summaries or any required documentation not including the assessment artefacts are the responsibility of the Technical Writer. Many members may be technical writers, but one lead writer should be forwarded all documents to be submitted to the project manager. 
+**Technical Writer:** FDD calls for user documentation, but any edits to planning documentation, meeting summaries or any required documentation not including the assessment artefacts are the responsibility of the Technical Writer. Many members may be technical writers, but one lead writer should be forwarded all documents to be submitted to the project manager. 
 
 Feature Driven Development has a few core practices; considering the experience and size of the team, as well as the complexity of the project we have adapted the practices list as follows: 
 
-Domain Object Modelling: Problem exploration and identification, which leads to building a framework on which to build the features list. 
+**Domain Object Modelling:** Problem exploration and identification, which leads to building a framework on which to build the features list. 
 
-Developing by Feature: Progress is made through developing and tracking a list of small features and feature sets that are valued by the client. 
+**Developing by Feature:** Progress is made through developing and tracking a list of small features and feature sets that are valued by the client. 
 
-Inspection: The team will use their best-known defect-detection mechanisms. This will involve rigorous testing and frequent communication. 
+**Inspection:** The team will use their best-known defect-detection mechanisms. This will involve rigorous testing and frequent communication. 
 
-Regular Builds: Once the first build is running, future versions will always be demonstrable. If it does not run and meet requirements, it is not eligible as a build. 
+**Regular Builds:** Once the first build is running, future versions will always be demonstrable. If it does not run and meet requirements, it is not eligible as a build. 
 
-Configuration Management: Detailed documentation of changes will be recorded, and historical tracking will be available for each completed source code file. 
+**Configuration Management:** Detailed documentation of changes will be recorded, and historical tracking will be available for each completed source code file. 
 
-Progress Reporting: Regular team communication to report back to the project manager, and milestone reports to the client and supervisor. 
+**Progress Reporting:** Regular team communication to report back to the project manager, and milestone reports to the client and supervisor. 
 This development methodology not clearly state practices for communication and reflection, so as a team we have decided on our own additional practices to cover these. They can be found outlined in the team contract. 
 
 Due to being a small team and each having several other commitments during the project, we have also elected to adopt some development processes from Kanban. Time management is a huge factor, and FDD lacks control over workload amounts, and methods for a clear, visual workflow. As a team, we will set a realistic limit to features in progress and track this progress on a Kanban board in GitHub. This should aid us in avoiding; building features we do not need, designing more features than we can code, writing more code than we can test and testing more code than we can deploy (J. Buchan, personal communication, April, 2016). 
 
-
-  
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/SDLC.png)
 
 Software Development Life-Cycle support (Abrahamsson et al., 2002). See below for header definitions.
 
-Concept Creation: This phase is where the need and viability of the system is evaluated, and a feasibility study is conducted to determine whether development should go ahead.
-Requirements Specification: The business requirements are gathered from stakeholders and analyzed for validity, complexity and importance.
-Design: Documents and prototypes are created to prepare a guideline for implementation.
-Code: The work put into the system, where features are programmed and implemented.
-Unit Testing: Tests created whilst coding so that programmed behaviours are validated to work as expected.
-Integration Testing: Tests created to ensure that each component of the system communicates with the others as expected.
-System Testing: Testing the behavior of the entire solution, as defined by the project scope.
-Acceptance Testing: Tests done by users to ensure all functional requirements and non-functional requirements are met.
-System in Use: After testing the product is deployed and maintained, bug fixes and required changes are addressed.
-
-
-
-
-
-
+**Concept Creation:** This phase is where the need and viability of the system is evaluated, and a feasibility study is conducted to determine whether development should go ahead.
+Requirements Specification: The business requirements are gathered from stakeholders and analyzed for validity, complexity and importance.  
+**Design:** Documents and prototypes are created to prepare a guideline for implementation.  
+**Code:** The work put into the system, where features are programmed and implemented.  
+**Unit Testing:** Tests created whilst coding so that programmed behaviours are validated to work as expected.  
+**Integration Testing: **Tests created to ensure that each component of the system communicates with the others as expected.  
+**System Testing:** Testing the behavior of the entire solution, as defined by the project scope.  
+**Acceptance Testing:** Tests done by users to ensure all functional requirements and non-functional requirements are met.  
+**System in Use:** After testing the product is deployed and maintained, bug fixes and required changes are addressed.  
 (What are the Software Development Life Cycle (SDLC) phases?, n.d.).
+
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/FDDProcess.png)
 
 Processes of FDD (Palmer & Felsing, 2002) 
   
- 
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/DnBProcess.png)
+
 Design and Build by feature processes of FDD. (Abrahamsson et al., 2002) 
 
 
-Methodology Rationale
+## Methodology Rationale
 FDD mainly focuses on the design and build of a system. The project we have been tasked with relies heavily on these stages, as our client’s top priority is to have a clear roadmap of the development so that the project may continue after we complete the Research and Development paper. 
+
 Following this reasoning, we found it would not be suitable to follow methodology like Scrum, as the length of the tasks are still unknown, and the skills necessary to implement the features may be more advanced than we have anticipated. Sprints would be ineffective, as a task may take less or more time than we expect, the rules around sprints would lead us to using our time inefficiently. It would be difficult for us to fully plan when we expect each part of the project to complete, so we needed a methodology that was more adaptive than Scrum. 
+
 Additionally, we opted to use a more lightweight methodology, as we preferred to tailor one to our own experiences. Each team member has already been a part of different project groups over the last two or more years, and therefore has gained knowledge on various methodologies and how well they worked with each group. Out-of-the-box methodologies like Scrum can be quite intimidating and stressful, as there are strict practices to follow; in failing those the project can quickly fall apart. 
+
 Also, because we are working with a non-technical client, and have been tasked with a project in a concept phase, methodologies such as Waterfall and Spiral were out of the question. It can be inferred that the requirements and design will absolutely change during development, and each feature is likely to cycle through more than one iteration. 
-FDD for us feels like a good choice, as it has a well-defined set of roles. Considering that our group has 5 members, and the prospectus called for a group size of 2-3 members, we need to ensure that each team member is able to make a worthy contribution to the project. All the while feeling like they are using their unique skillset to the best of their ability. In particular, the programmer role, as stated above, will be an amalgamation of several roles, which allows each member to be an expert of their own domain within the project, giving each member the opportunity to take on a leadership role. 
-Our initial meeting with the client revealed that there are few stakeholders in the project, and as a busy person, he will not have constant input into the project, so he only wishes to hear from us as we hit milestones and regarding design decisions.  In this respect, we searched for a methodology that put more responsibility in the developers, than in the client or stakeholders. We found FDD is very self-directed, that is to say, that development can move forward without the need to check in constantly with a client at the end of sprints or cycles. Quality control relies on the developers and testers themselves, so they can ensure their work is up to standard. 
-FDD covers the phases from requirements specification, up to system testing, in the aspects of project management, processes and practices. This suits this project, as the earlier stages of project conception were covered by the client, so we can focus on the requirements and rely on the client to provide feedback as the product owner.
-Communications Management Plan
-Introduction 
+FDD for us feels like a good choice, as it has a well-defined set of roles. Considering that our group has 5 members, and the prospectus called for a group size of 2-3 members, we need to ensure that each team member is able to make a worthy contribution to the project. All the while feeling like they are using their unique skillset to the best of their ability.  In particular, the programmer role, as stated above, will be an amalgamation of several roles, which allows each member to be an expert of their own domain within the project, giving each member the opportunity to take on a leadership role. 
+
+Our initial meeting with the client revealed that there are few stakeholders in the project, and as a busy person, he will not have constant input into the project, so he only wishes to hear from us as we hit milestones and regarding design decisions.  In this respect, we searched for a methodology that put more responsibility in the developers, than in the client or stakeholders. We found FDD is very self-directed, that is to say, that development can move forward without the need to check in constantly with a client at the end of sprints or cycles. Quality control relies on the developers and testers themselves, so they can ensure their work is up to standard.  
+
+FDD covers the phases from requirements specification, up to system testing, in the aspects of project management, processes and practices. This suits this project, as the earlier stages of project conception were covered by the client, so we can focus on the requirements and rely on the client to provide feedback as the product owner.  
+
+## Communications Management Plan
+### Introduction 
 The Communications Management plan will be used to set the communications structure for this project. This will serve as a guide for communications throughout the life of the project and will be updated as communications need to be changed. In this plan the identities and the roles of the persons involved in this project will be defined.  
 It also includes a communications matrix which maps the communication requirements of this project. An in-depth guide for conducting meetings details both the communications rules and how the meetings will be conducted, ensuring successful meetings. A project team directory is included to provide contact information for all stakeholders directly involved in the project. 
   
-Communication Approach 
+### Communication Approach 
 Vinicius, the Project Manager for this R&D project will ensure effective communications in this project by recording meeting minutes, guiding meetings and allocating project tasks. The communications requirements are documented in the Communications Matrix presented in this document.  
 As with many projects, updates or changes may be necessary as the project progresses. 
 Changes or updates may be required due to changes in personnel, scope, budget, or other reasons. 
 These changes should be approved by stakeholders (Client and Supervisor), updated in the documentation and redistributed to the team and all stakeholders. 
  
-Communication Constraints 
+### Communication Constraints 
 All project communication activities will occur within the project’s approved budget, schedule, and resource allocations. The project manager is responsible for ensuring that communication activities are performed by the project team, and without external resources which will result in exceeding the authorized budget. Communication activities will occur in accordance with the frequencies detailed in the Communication Matrix in order to ensure the project adheres to schedule constraints. 
   
-Stakeholder Communication Requirements 
+### Stakeholder Communication Requirements 
 As part of identifying all project stakeholders, the project group will communicate with each stakeholder in order to determine their preferred frequency and method of communication. This feedback will be maintained by the project manager in the project’s Stakeholder Register. Standard project communications will occur in accordance with the Communication Matrix. 
 Once all stakeholders have been identified and communication requirements are established, the project team will maintain this information in the project’s Stakeholder Register and use this, along with the project communication matrix as the basis for all communications.
 
  
-Communication Matrix 
-Communication Type 	Objective 	Medium 	Frequency 	Audience 	Deliverable 	Format 
-Kickoff Meeting 	Introduce team members 	Face-to-Face 	Once 	Team 	N/A 	N/A 
-Team Meetings 	Review progress of project and work to be done 	Face-to-Face 	Weekly 	Team 	Meeting Minutes 	Copy archived in OneNote on the cloud 
-Supervisor Meetings 	Get answers to questions and guidance for the project 	Face-to-Face 	When necessary 	Nikola Kasabov
-(Project Supervisor) 	Project Status Report 	Copy archived in OneNote on the cloud 
-Client Meetings 	Report on status of project to client and get feedback 	Face-To-Face 	When necessary 	Robin Hankin (Client), Nikola Kasabov (Project supervisor) 	Project Status Report 	Copy archived in OneNote on the cloud 
-Project Status Reports 	Report project status including activities, progress, costs and problems 	E-mail 	Monthly 	Robin Hankin (Client), Stephen Thorpe (Project Moderator)
-Nikola Kasabov (Project Supervisor)	Project Status Report 	E-mail
+### Communication Matrix
+ Communication Type | Objective | Medium Frequency | Audience | Deliverable | Format  
+ --- | --- | --- | --- | --- | ---
+Kickoff Meeting | Introduce team members | Face-to-Face | Once | Team | N/A | N/A  
+Team Meetings | Review progress of project and work to be done | Face-to-Face | Weekly | Team | Meeting Minutes | Copy archived in OneNote on the cloud  
+Supervisor Meetings | Get answers to questions and guidance for the project | Face-to-Face | When necessary | Nikola Kasabov (Project Supervisor) | Project Status Report | Copy archived in OneNote on the cloud  
+Client Meetings | Report on status of project to client and get feedback | Face-To-Face | When necessary | Robin Hankin (Client), Nikola Kasabov (Project supervisor) | Project Status Report | Copy archived in OneNote on the cloud  
+Project Status Reports | Report project status including activities, progress, costs and problems | E-mail | Monthly | Robin Hankin (Client), Stephen Thorpe (Project Moderator) Nikola Kasabov (Project Supervisor) | Project Status Report | E-mail  
 
+
+## Project Plan
+### Work Breakdown Structure
+1.	Initiation  
+1.1.	Project Proposal  
+1.2.	Project Proposal Presentation  
+2.	Planning  
+2.1.	Feasibility Evaluation  
+2.1.1.	Operational feasibility  
+2.1.2.	Resource feasibility  
+2.1.3.	Technical feasibility  
+2.1.4.	Schedule feasibility  
+2.1.5.	Financial and Legal feasibility  
+2.2.	Project Process Analysis and Review  
+2.2.1.	Presentation to Client  
+2.2.2.	Mid Project Progress Review  
+2.3.	Major Upskilling  
+3.	Executing  
+3.1.	Iteration 0  
+3.1.1.	Develop an Overall Model of system  
+3.1.2.	Build a Features List  
+3.1.3.	Plan by Feature  
+3.2.	Iteration 1 – X  
+3.2.1.	Design by Feature  
+3.2.2.	Build by Feature  
+3.2.3.	Review of Object Model for changes (optional step)  
+3.2.4.	Minor Upskilling (where necessary)  
+3.3.	Client Feedback  
+3.4.	Supervisor Feedback  
+4.	Closing  
+4.1.	Poster  
+4.2.	Reflective Report  
+4.3.	Portfolio  
+4.4.	Final Release  
  
-Project Plan
-Work Breakdown Structure
-1.	Initiation
-1.1.	Project Proposal
-1.2.	Project Proposal Presentation
-2.	Planning
-2.1.	Feasibility Evaluation
-2.1.1.	Operational feasibility
-2.1.2.	Resource feasibility
-2.1.3.	Technical feasibility
-2.1.4.	Schedule feasibility
-2.1.5.	Financial and Legal feasibility
-2.2.	Project Process Analysis and Review
-2.2.1.	Presentation to Client
-2.2.2.	Mid Project Progress Review
-2.3.	Major Upskilling
-3.	Executing
-3.1.	Iteration 0
-3.1.1.	Develop an Overall Model of system
-3.1.2.	Build a Features List
-3.1.3.	Plan by Feature
-3.2.	Iteration 1 – X
-3.2.1.	Design by Feature
-3.2.2.	Build by Feature
-3.2.3.	Review of Object Model for changes (optional step)
-3.2.4.	Minor Upskilling (where necessary)
-3.3.	Client Feedback
-3.4.	Supervisor Feedback
-4.	Closing
-4.1.	Poster
-4.2.	Reflective Report
-4.3.	Portfolio
-4.4.	Final Release
- 
-Provisional Milestone Plan
-Provisional Milestones	Semester	Finish
-Project Proposal	
+## Provisional Milestone Plan
+Provisional Milestones | Semester | Finish  
+ --- | --- | ---
+Project Proposal | 1 | 30/03/17 
+Project Proposal Presentation |  | 31/03/17  
+Feasibility Evaluation |  | 26/05/17  
+Project process analysis and review |  | 26/05/17  
+Presentation to Client |  | 2/06/17  
+Mid project progress review |  | 2/06/17  
+Major Upskilling |  | 14/07/17  
+Holiday | ---------- | 14/07/17  
+ Stage 0 | 2 | 28/07/17  
+Plan - design of project model complete |  | 28/07/17  
+ Stage 1 |  | 11/08/17  
+Framework and Database setup complete |  | 11/08/17  
+Stage 2	|  | 25/08/17  
+Website development complete |  | 25/08/17  
+Stage 3	|  | 22/09/17  
+Website integration with database completed |  | 22/09/17  
+Stage 4	|  | 06/10/17  
+Online Real Time Scoreboard implementation complete |  | 06/10/17  
+Stage 5	|  | 20/10/17  
+Website UX\UI improvement complete |  | 20/10/17  
+Handover Complete |  | 27/10/17  
+Client feedback |  | 29/09/17  
+Supervisor feedback |  | 20/10/17  
+Poster |  | 3/11/17  
+Reflective Report |  | 3/11/17  
+Portfolio and Final Product |  | 3/11/17  
 
 
-
-1
-
-	30/03/17
-Project Proposal Presentation		31/03/17
-Feasibility Evaluation		26/05/17
-Project process analysis and review		26/05/17
-Presentation to Client		2/06/17
-Mid project progress review		2/06/17
-Major Upskilling 		14/07/17
-Holiday	----------	14/07/17
- Stage 0 	
-
-
-
-
-
-
-
-
-2	28/07/17
-Plan - design of project model complete		28/07/17
- Stage 1		11/08/17
-Framework and Database setup complete		11/08/17
-Stage 2		25/08/17
-Website development complete		25/08/17
-Stage 3		22/09/17
-Website integration with database completed		22/09/17
-Stage 4		06/10/17
-Online Real Time Scoreboard implementation complete		06/10/17
-Stage 5		20/10/17
-Website UX\UI improvement complete		20/10/17
-Handover Complete 		27/10/17
-Client feedback		29/09/17
-Supervisor feedback		20/10/17
-Poster		3/11/17
-Reflective Report		3/11/17
-Portfolio and Final Product		3/11/17
-
-Legend:
-	Red text indicates Project Deliverable
-Network Diagram
-Please refer to Appendix A
-Gantt Chart
-Please refer to Appendix B
+## Network Diagram  
+Please refer to Appendix A  
+## Gantt Chart
+Please refer to Appendix B  
  
 
-Justification
-	Project Plan was designed to address the client's main request and satisfy our team needs when entered in the developing phase. Since the project deliverable does not limit to the software development attribute only, a significant emphasis is given to research and analysis of the project requirements and necessary infrastructure to deliver the product. A structured view of the milestones may be seen in the work breakdown structure(WBS) and a visual representation in the Gantt Chart and Network diagram. 
+## Justification
+	Project Plan was designed to address the client's main request and satisfy our team needs when entered in the developing phase. Since the project deliverable does not limit to the software development attribute only, a significant emphasis is given to research and analysis of the project requirements and necessary infrastructure to deliver the product. A structured view of the milestones may be seen in the work breakdown structure(WBS) and a visual representation in the Gantt Chart and Network diagram.  
 
-The feasibility study will be broken down into the following segments:
+The feasibility study will be broken down into the following segments:  
+
 	• Technical Feasibility: Investigate different implementations of the proposed system, the hardware, software and infrastructure required for each implementation, and any existing solutions that may be utilized. 
 	• Operational Feasibility: Investigate if the proposed system suits the stakeholders involved (judges in particular) and how well the proposed system solves the project problem.
 	• Resource Feasibility: Investigate resources such how much time is available to build the system, when it can be built, and what hardware and software are available.
@@ -530,48 +517,43 @@ Appendix B
 
 
  
-Appendix C
-Key: 
-Nu = Never used; Tried= Used few times \ can get around it; 
-OK = Have some knowledge; Conf = Feels comfortable
-Skill Matrix 
-Group	Skill Expertise	Vini	Hayley	Karanjit	Jin	Alex
-		Nu	Tried	Ok	Conf	Nu	Tried	Ok	Conf	Nu	Tried	Ok	Conf	Nu	Tried	Ok	Conf	Nu	Tried	Ok	Conf
-Application Server	Apache	 	x	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	x	 	 
-	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
-	 
-Database	Oracle 11g Database	 	x	 	 	 	 	 	 	 	x	 	 	 	x	 	 	 	x	 	 
-	MySQL	 	 	 	 	 	 	 	 	 	x	 	 	 	 	 	 	 	x	 	 
-	 
-Web Technology	ASP.NET	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
-	HTML/XHTML 1.1/CSS 2.0	 	 	 	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 
-	HTML5\CSS3	 	 	x	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
-	XML/XSLT	 	x	 	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 
-	 
-Mobile Computing	Android	 	 	x	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	x	 
-	IOS	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	x	 	 
-	Windows	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
-	 
-Languages / Development Tools	C	 	x	 	 	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 
-	C++	 	 	 	 	 	 	 	x	 	 	 	 	 	x	 	 	 	 	 	x
-	JAVA	 	 	x	 	 	 	 	x	 	 	 	x	 	 	x	 	 	 	 	x
-	C#	 	x	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 	 	 	 
-	Python	 	 	 	 	 	 	 	 	 	x	 	 	 	x	 	 	 	 	 	 
-	PHP	 	x	 	 	 	 	x	 	 	x	 	 	 	x	 	 	 	 	 	 
-	Javascript	 	x	 	 	 	x	 	 	 	x	 	 	 	 	 	 	 	 	 	 
-	Ruby	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 	 	 	 	 
-	 
-Project Management Tools	MS PROJECT	 	 	x	 	 	 	 	x	 	x	 	 	 	x	 	 	 	 	 	 
-	Trello	 	 	 	x	 	 	x	 	 	 	 	x	 	 	 	x	 	 	 	x
-	 
-Multimedia	ADOBE PHOTOSHOP	 	 	 	 	 	 	 	x	 	 	x	 	 	 	 	 	 	x	 	 
-	AFTER EFFECTS	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 	 	 	 
-	ADOBE ILLUSTRATOR	 	 	 	 	 	x	 	 	 	x	 	 	 	 	 	 	 	 	 	 
-	PREMIER	 	 	 	 	 	 	 	x	 	 	 	 	 	 	x	 	 	 	 	 
-	 
-QA Expertise	White Box Testing	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 	x	 	 
-	Black Box Testing	 	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 	x	 	 
-	Performance Testing	 	 	 	 	 	x	 	 	 	 	 	 	 	 	 	 	 	 	 	 
+## Appendix C
+**Key:** 
+**Nu** = Never used; **Tried**= Used few times \ can get around it; 
+**OK** = Have some knowledge; **Conf** = Feels comfortable  
+
+**Skill Matrix**  
+
+Group | Skill Expertise | Vini | - | - | - | Hayley | - | - |  - | Karanjit | - | - | - | Jin | - | - | - | Alex | - | - | -    
+ --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+ ---- | - | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf  
+Application Server | Apache | | x | | | | | | | | | | | | | | | x | |   	 	 	 	 	 	 	 	 	 	 	 	 	 	 		 	 
+Database | Oracle 11g Database | | x | | | | | | | | x | | | | x | | | x | |   
+ --- | MySQL | | | | | | x | | | | x | | | | | | | x | |    
+Web Technology | ASP.NET | | | | | | | | | | | | | | | | | | |    	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
+ --- | HTML/XHTML 1.1/CSS 2.0 | | | | | | | | | | x | | | | | | | | |    	 	 	 	 	 	 	 	  	 	 	 	 	 	 	 	 	 
+ --- | HTML5\CSS3 | | | x | | | | | | | | | | | | | | | |   
+ --- | XML/XSLT | | x | | | | | | | | x | | | | | | | | |    
+Mobile Computing | Android | | x | | | | x | | | | x | | | | | | | | x |    
+ --- | IOS | | | | | | | | | | | | | | | | | x | |   	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
+ --- | Windows | | | | | | | | | | | | | | | | | | |   
+Languages / Development Tools | C | | x | | | | | | | | | x | | | | | | | |   
+ --- | C++ | | | | | | | | x | | | | | | x | | | | | x   	 	 	 	 	 	 
+ --- | JAVA | | | x | | | | | x | | | | x | | | x | | | | x   	 	 	 	
+ --- | C# | | x | | | | | x | | | | | | | | x | | | | x  
+ --- | Python | | | | | | | | | | x | | | | x | | | | |   
+ --- | PHP | | x | | | | | x | | | x | | | | x | | | x | |   
+ --- | Javascript | | x | | | | | | | | x | | | | x | | | x | |    
+ --- | Ruby | | x | | | | | | | | x | | | | x | | | x | |   
+Project Management Tools | MS PROJECT  | x | | | | | | | | x | | | | x | | | x | |   
+ --- | Trello | | x | | | | | | | | x | | | | x | | | x | |  
+Multimedia | ADOBE PHOTOSHOP | | x | | | | | | | | x | | | | x | | | x | |    	 	 	 	 	 	 	 
+ --- | AFTER EFFECTS | | x | | | | | | | | x | | | | x | | | x | |    
+ --- | ADOBE ILLUSTRATOR | | x | | | | | | | | x | | | | x | | | x | |   
+ --- | PREMIER | | x | | | | | | | | x | | | | x | | | x | |    
+QA Expertise | White Box Testing | | x | | | | | | | | x | | | | x | | | x | |    
+ --- | Black Box Testing | | x | | | | | | | | x | | | | x | | | x | |   	 	 	 	 	 	 	
+ --- | Performance Testing | | x | | | | | | | | x | | | | x | | | x | |   
 
 Appendix D
 

@@ -35,7 +35,7 @@
 - Team Agreement  
 
  
-## Terms of Reference  
+# Terms of Reference
 ### Organisation 
 The Auckland Mathematical Association (AMA) is an organisation whose goal is to promote, support and improve the mathematical education in the Auckland region. Every year AMA holds a mathematics competition called Casio MATHEX. The event is aimed at year 7-10 students in which about 100 teams of 4 students compete for prizes. The event is usually hosted at ASB Stadium, Kohimarama and is very well attended.  
  
@@ -195,36 +195,49 @@ These processes are iterative, and may be repeated on the same feature once it i
 
 FDD has a set of specific roles, we have elected to use a selection of these roles, customising for our project’s needs regarding complexity and considering the size of our team. The roles, adapted from Palmer and Felsing’s (2002) list are below. 
 
-**Project Manager:** Administrative leader of the project. Aids the team by shielding them from outside distractions and provide the working conditions. The Project Manager is responsible for arranging meetings (time and location), the team’s budget, as well as communicating with people who hold no stakes in the project, should there be a situation in which information is required. This project manager differs slightly from the traditional FDD manager, as we do not have control over all project costs or the schedule. 
+**Project Manager:**  
+Administrative leader of the project. Aids the team by shielding them from outside distractions and provide the working conditions. The Project Manager is responsible for arranging meetings (time and location), the team’s budget, as well as communicating with people who hold no stakes in the project, should there be a situation in which information is required. This project manager differs slightly from the traditional FDD manager, as we do not have control over all project costs or the schedule. 
 
-**Chief Architect:** Lead designer, is responsible for the overall design of the system and meeting with the team to discuss design decisions. Any design issues are the final say of the Chief Architect. 
+**Chief Architect:**  
+Lead designer, is responsible for the overall design of the system and meeting with the team to discuss design decisions. Any design issues are the final say of the Chief Architect. 
 
-**Development Manager:** Leads daily development activities, delegates tasks when needed and resolves team conflicts. Additionally, the Development Manager is responsible for any resourcing issues. 
+**Development Manager:**  
+Leads daily development activities, delegates tasks when needed and resolves team conflicts. Additionally, the Development Manager is responsible for any resourcing issues. 
 
-**Build Engineer:** Sets up, maintains and runs the build process. The Build Engineer also manages version control and publishing of documentation. 
+**Build Engineer:**  
+Sets up, maintains and runs the build process. The Build Engineer also manages version control and publishing of documentation. 
 
-**Programmer:** Is not specific to FDD, but is rather an amalgamation of several roles that may or may not be needed. All team members may be programmers, if the feature list allows for it, or there may only be one, quite simply, a programmer builds the system in code. 
+**Programmer:**  
+Is not specific to FDD, but is rather an amalgamation of several roles that may or may not be needed. All team members may be programmers, if the feature list allows for it, or there may only be one, quite simply, a programmer builds the system in code. 
 
-**Tester:** Verifies the system is meeting the requirements outlined, this task will be taken on by all programmers. 
+**Tester:**  
+Verifies the system is meeting the requirements outlined, this task will be taken on by all programmers. 
 
-**Technical Writer:** FDD calls for user documentation, but any edits to planning documentation, meeting summaries or any required documentation not including the assessment artefacts are the responsibility of the Technical Writer. Many members may be technical writers, but one lead writer should be forwarded all documents to be submitted to the project manager. 
+**Technical Writer:**  
+FDD calls for user documentation, but any edits to planning documentation, meeting summaries or any required documentation not including the assessment artefacts are the responsibility of the Technical Writer. Many members may be technical writers, but one lead writer should be forwarded all documents to be submitted to the project manager. 
 
 Feature Driven Development has a few core practices; considering the experience and size of the team, as well as the complexity of the project we have adapted the practices list as follows: 
 
-**Domain Object Modelling:** Problem exploration and identification, which leads to building a framework on which to build the features list. 
+**Domain Object Modelling:**  
+Problem exploration and identification, which leads to building a framework on which to build the features list. 
 
-**Developing by Feature:** Progress is made through developing and tracking a list of small features and feature sets that are valued by the client. 
+**Developing by Feature:**  
+Progress is made through developing and tracking a list of small features and feature sets that are valued by the client. 
 
-**Inspection:** The team will use their best-known defect-detection mechanisms. This will involve rigorous testing and frequent communication. 
+**Inspection:**  
+The team will use their best-known defect-detection mechanisms. This will involve rigorous testing and frequent communication. 
 
-**Regular Builds:** Once the first build is running, future versions will always be demonstrable. If it does not run and meet requirements, it is not eligible as a build. 
+**Regular Builds:**  
+Once the first build is running, future versions will always be demonstrable. If it does not run and meet requirements, it is not eligible as a build. 
 
-**Configuration Management:** Detailed documentation of changes will be recorded, and historical tracking will be available for each completed source code file. 
+**Configuration Management:**  
+Detailed documentation of changes will be recorded, and historical tracking will be available for each completed source code file. 
 
-**Progress Reporting:** Regular team communication to report back to the project manager, and milestone reports to the client and supervisor. 
-This development methodology not clearly state practices for communication and reflection, so as a team we have decided on our own additional practices to cover these. They can be found outlined in the team contract. 
+**Progress Reporting:**  
+Regular team communication to report back to the project manager, and milestone reports to the client and supervisor. 
+This development methodology not clearly state practices for communication and reflection, so as a team we have decided on our own additional practices to cover these. They can be found outlined in the team contract.   
 
-Due to being a small team and each having several other commitments during the project, we have also elected to adopt some development processes from Kanban. Time management is a huge factor, and FDD lacks control over workload amounts, and methods for a clear, visual workflow. As a team, we will set a realistic limit to features in progress and track this progress on a Kanban board in GitHub. This should aid us in avoiding; building features we do not need, designing more features than we can code, writing more code than we can test and testing more code than we can deploy (J. Buchan, personal communication, April, 2016). 
+Due to being a small team and each having several other commitments during the project, we have also elected to adopt some development processes from Kanban. Time management is a huge factor, and FDD lacks control over workload amounts, and methods for a clear, visual workflow. As a team, we will set a realistic limit to features in progress and track this progress on a Kanban board in GitHub. This should aid us in avoiding; building features we do not need, designing more features than we can code, writing more code than we can test and testing more code than we can deploy (J. Buchan, personal communication, April, 2016).  
 
 ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/SDLC.png)
 
@@ -364,282 +377,285 @@ Please refer to Appendix A
 Please refer to Appendix B  
  
 
-## Justification
-	Project Plan was designed to address the client's main request and satisfy our team needs when entered in the developing phase. Since the project deliverable does not limit to the software development attribute only, a significant emphasis is given to research and analysis of the project requirements and necessary infrastructure to deliver the product. A structured view of the milestones may be seen in the work breakdown structure(WBS) and a visual representation in the Gantt Chart and Network diagram.  
+## Justification  
+The Project Plan was designed to address the client's main request and satisfy our team needs when entered in the developing phase. Since the project deliverable does not limit to the software development attribute only, a significant emphasis is given to research and analysis of the project requirements and necessary infrastructure to deliver the product.   
+A structured view of the milestones may be seen in the work breakdown structure(WBS) and a visual representation in the Gantt Chart and Network diagram.  
 
 The feasibility study will be broken down into the following segments:  
 
-	• Technical Feasibility: Investigate different implementations of the proposed system, the hardware, software and infrastructure required for each implementation, and any existing solutions that may be utilized. 
-	• Operational Feasibility: Investigate if the proposed system suits the stakeholders involved (judges in particular) and how well the proposed system solves the project problem.
-	• Resource Feasibility: Investigate resources such how much time is available to build the system, when it can be built, and what hardware and software are available.
-	• Schedule Feasibility: Investigate how long it will take to develop the system (software and hardware).
-	• Financial Feasibility: Investigate the total estimated cost of the project.
-	• Legal Feasibility: Investigate whether the proposed system will conflict with any legal requirements of Auckland University of Technology, Auckland Mathematics Association, and ASB Stadium. 
-Once the feasibility study is finished and a report is constructed, we will look to present our findings to our client Robin Hankin. If the project is deemed feasible, we will also recommend a implementation of the proposed system to the client that best suits our needs. It is important for us to make sure that our implementation meets the client's requirements and this meeting will allow us to discuss the implementation in detail.
+**• Technical Feasibility:** Investigate different implementations of the proposed system, the hardware, software and infrastructure required for each implementation, and any existing solutions that may be utilized.  
+**• Operational Feasibility:** Investigate if the proposed system suits the stakeholders involved (judges in particular) and how well the proposed system solves the project problem.  
+**• Resource Feasibility:** Investigate resources such how much time is available to build the system, when it can be built, and what hardware and software are available.  
+**• Schedule Feasibility:** Investigate how long it will take to develop the system (software and hardware).
+**• Financial Feasibility:** Investigate the total estimated cost of the project.  
+**• Legal Feasibility:** Investigate whether the proposed system will conflict with any legal requirements of Auckland University of Technology, Auckland Mathematics Association, and ASB Stadium.   
+
+Once the feasibility study is finished and a report is constructed, we will look to present our findings to our client Robin Hankin. If the project is deemed feasible, we will also recommend a implementation of the proposed system to the client that best suits our needs. It is important for us to make sure that our implementation meets the client's requirements and this meeting will allow us to discuss the implementation in detail.  
   
-Our project may differ from others, as there will be a large amount of time spent on planning as a major deliverable is the feasibility study. This is at the request of the client, as he will need to pass on this roadmap and feasibility study to the Auckland Mathematical Association to review. Dr. Hankin is not directly in control of whether the system will be implemented, he has asked for the aid of AUT students to promote AUT and find a cost-effective way to create technology as well.
-Therefore, we will be spending a large portion of the project ensuring that we meet the client’s needs before we begin development. However, no matter the outcome of the feasibility study, we intend to create a piece of software that serves the functions the client has requested.
-Project phases
-Initiating
-In this stage, there is an emphasis on developing a team work environment and understand the project to be proposed. The team will be introduced to the client and few possible stakeholders in order to gather information and requirements about the project in discussion. These steps will lead to the development of a project proposal in which aims to outline the rationale, scope, methodology approach, plan and the skills required to complete the project.
+Our project may differ from others, as there will be a large amount of time spent on planning as a major deliverable is the feasibility study. This is at the request of the client, as he will need to pass on this roadmap and feasibility study to the Auckland Mathematical Association to review. Dr. Hankin is not directly in control of whether the system will be implemented, he has asked for the aid of AUT students to promote AUT and find a cost-effective way to create technology as well.  
+Therefore, we will be spending a large portion of the project ensuring that we meet the client’s needs before we begin development. However, no matter the outcome of the feasibility study, we intend to create a piece of software that serves the functions the client has requested.  
+
+## Project phases  
+### Initiating  
+In this stage, there is an emphasis on developing a team work environment and understand the project to be proposed. The team will be introduced to the client and few possible stakeholders in order to gather information and requirements about the project in discussion. These steps will lead to the development of a project proposal in which aims to outline the rationale, scope, methodology approach, plan and the skills required to complete the project.  
  
-Planning 
-In this stage, we target a detailed project feasibility study that will assists the client deciding if the project should take place or not and will contain enough information to assists future team undertaking this project. A greater in-depth investigation of the project requirements will be undertaken, followed by an extensive research that will highlight the project constraints and stablish the structure required to the commence of the product development. In addition, more the one solution to the client\organization problem will be introduced
+### Planning  
+In this stage, we target a detailed project feasibility study that will assists the client deciding if the project should take place or not and will contain enough information to assists future team undertaking this project. A greater in-depth investigation of the project requirements will be undertaken, followed by an extensive research that will highlight the project constraints and stablish the structure required to the commence of the product development. In addition, more the one solution to the client\organization problem will be introduced.  
  
-Executing 
+### Executing 
 At conclusion of the planning phase, there will be enough information to start the product development where the use of our chosen methodology Feature Driven Development (FDD) will apply; this phase will be broken down into iterations.
-The first iteration, Iteration0, will take 2 weeks and will construct our project model that will be used throughout the followed iterations. In this iteration, we will model the project with diagrams, followed by breaking the project into features and grouping them by dependencies and priority.
-The following iterations are consisted on the design, construction, and test of a set of features gathered in iteration0. When feature is concluded the team will quickly review project model to ensure no changes have been made to it. Each iteration may or may not require minor upskilling.
-There may be as many iterations as required, as it is outlined in the chosen methodology, until either the client is happy with the product or the time allocated is concluded.
+The first iteration, Iteration0, will take 2 weeks and will construct our project model that will be used throughout the followed iterations. In this iteration, we will model the project with diagrams, followed by breaking the project into features and grouping them by dependencies and priority.  
+The following iterations are consisted on the design, construction, and test of a set of features gathered in iteration0. When feature is concluded the team will quickly review project model to ensure no changes have been made to it. Each iteration may or may not require minor upskilling.  
+There may be as many iterations as required, as it is outlined in the chosen methodology, until either the client is happy with the product or the time allocated is concluded.  
  
-Closing
-Project closing will include the finalization of any pending documentation as well as final client meeting to inform client of overall project status.  A final presentation will be arranged. 
-Project will be then concluded and team will focus on our paper deliverables.
- 
+### Closing  
+Project closing will include the finalization of any pending documentation as well as final client meeting to inform client of overall project status.  A final presentation will be arranged.  
+Project will be then concluded and team will focus on our paper deliverables.  
  
 **Note: There may be required changes to the project plan depending on the outcome of the planning phase or any further alterations requested by client.
 
  
-Risk Management Plan
-Risk 	Risk Level 	Control/Recommendation 
-Proposal presentation may be rejected.  
- 	High  	Ensure that a draft of the proposal is sent to the supervisor before the presentation to ensure that it is up to standards. The presentation must be well planned and rehearsed. In case of rejection, the proposal must be reviewed until a satisfactory level is reached. 
-Project data is lost due to an unexpected accident. 	High 	Regularly backup all data for this project to online/cloud storage such as Google Drive and GitHub. 
-Supervisor is not assigned or is unavailable to work/contact with the group for an extended period of time. 	Medium 	Contact Steven Thorpe querying supervisor details and available options. If supervisor is unavailable for important actions then Steven may be treated as a temporary supervisor. Risk level may be escalated if this continues for an extremely long period of time.  
-Team member leaves the team unexpectedly. 	Medium 	That team member's role must be re-assigned and their workload distributed among the rest of the team. If possible, any work that team member was working should be retrieved.  
-Hardware costs exceed allocated funds. 	Medium 	There are several options.  
-1.	Negotiate with Stakeholders to increase funding.  
-2.	Find another vendor with a cheaper price. 
-3.	Decrease the requirements for hardware and seek a cheaper alternative.  
-Stakeholders have an inaccurate expectation for the project. 	Low 	The feasibility report must clearly include the scope and specifications of the project as well as limitations. This feasibility report should be presented to stakeholders and feedback should be recorded to get an idea of what the stakeholder perceives. 
-Key:
-Risk Level 	Risk Evaluation 	Risk Mitigation 
-High 	Risks which will have a severe impact on the completion of the project. These risks may cause critical and key requirements to fail. The impact and control of these risks may deplete an excessive amount of resources. 	Risk must be monitored on a daily basis. The risk owner must document all avoidance and mitigation strategies and must be made readily available and easily accessible. These strategies must be put into action until the risk is diminished or is avoided.  
-Medium 	Risks which will have a moderate impact on the completion of the project. These risks may cause requirements to be at a minimal acceptable level only. The impact and control of these risks may deplete a moderate amount of resources. 	Risk must be monitored on a weekly basis. The risk owner will document all avoidance and mitigation strategies. These strategies will be put into action until the risk is diminished or is avoided.  
-Low 	Risks which will have a minor impact on the completion of the project. These risks may cause some requirements to be below targeted goals but will still be satisfactory. The impact and control of these risks may deplete a minimal amount of resources. 	Risk must be monitored on a bi-weekly basis. Avoidance and mitigation strategies can be documented and put into action but is not necessary unless it is possible for the risk to escalate levels. 
+## Risk Management Plan
+
+Risk |	Risk Level | Control/Recommendation 
+ --- | --- | ---
+Proposal presentation may be rejected. | High |	Ensure that a draft of the proposal is sent to the supervisor before the presentation to ensure that it is up to standards. The presentation must be well planned and rehearsed. In case of rejection, the proposal must be reviewed until a satisfactory level is reached.  
+Project data is lost due to an unexpected accident. | High | Regularly backup all data for this project to online/cloud storage such as Google Drive and GitHub.   
+Supervisor is not assigned or is unavailable to work/contact with the group for an extended period of time. | Medium | Contact Steven Thorpe querying supervisor details and available options. If supervisor is unavailable for important actions then Steven may be treated as a temporary supervisor. Risk level may be escalated if this continues for an extremely long period of time.  
+Team member leaves the team unexpectedly. | Medium  | That team member's role must be re-assigned and their workload distributed among the rest of the team. If possible, any work that team member was working should be retrieved.   
+Hardware costs exceed allocated funds. | Medium | There are several options. - Negotiate with Stakeholders to increase funding. - Find another vendor with a cheaper price. - Decrease the requirements for hardware and seek a cheaper alternative.   
+Stakeholders have an inaccurate expectation for the project. | Low | The feasibility report must clearly include the scope and specifications of the project as well as limitations. This feasibility report should be presented to stakeholders and feedback should be recorded to get an idea of what the stakeholder perceives.  
+
+### Key:  
+Risk Level | Risk Evaluation |	Risk Mitigation  
+ --- | --- | ---  
+High | Risks which will have a severe impact on the completion of the project. These risks may cause critical and key requirements to fail. The impact and control of these risks may deplete an excessive amount of resources.  | Risk must be monitored on a daily basis. The risk owner must document all avoidance and mitigation strategies and must be made readily available and easily accessible. These strategies must be put into action until the risk is diminished or is avoided.    
+Medium | Risks which will have a moderate impact on the completion of the project. These risks may cause requirements to be at a minimal acceptable level only. The impact and control of these risks may deplete a moderate amount of resources. |  	Risk must be monitored on a weekly basis. The risk owner will document all avoidance and mitigation strategies. These strategies will be put into action until the risk is diminished or is avoided.   
+Low | Risks which will have a minor impact on the completion of the project. These risks may cause some requirements to be below targeted goals but will still be satisfactory. The impact and control of these risks may deplete a minimal amount of resources. | Risk must be monitored on a bi-weekly basis. Avoidance and mitigation strategies can be documented and put into action but is not necessary unless it is possible for the risk to escalate levels.   
  
  
-Skills and Knowledge Involved
-Skills and knowledge involved. Identify the skills and knowledge required to complete this project. List the IT-specific (specific to your degree) skills first and then add the full range of personal, professional and technical capabilities. Identify what skills and knowledge are not yet available in your team and how or when you plan to acquire them. Make sure time for this upskilling is also included in your plan. 
+# Skills and Knowledge Involved
+Skills and knowledge involved. Identify the skills and knowledge required to complete this project. List the IT-specific (specific to your degree) skills first and then add the full range of personal, professional and technical capabilities. Identify what skills and knowledge are not yet available in your team and how or when you plan to acquire them. Make sure time for this upskilling is also included in your plan.  
  
-Personal Capabilities 
-Skill 	Description 	Presence in team 	Plan for upskilling 
-Programming ability 	Having the necessary programming skills to partake in this software development project. 	Yes 	  
-Communication 	Being able to effectively communicate thoughts, concerns and information with team members, supervisor and the client.  	Yes 	  
-Research and Learning 	To be able to independently learn skills that are needed for the project. 	Yes 	  
-Problem Solving 	To be able to find the most suitable solutions to problems using the tools and knowledge available. 	Yes 	  
+## Personal Capabilities 
+Skill | Description | Presence in team | Plan for upskilling  
+ --- | --- | --- | ---
+Programming ability | Having the necessary programming skills to partake in this software development project. | Yes | 	  
+Communication | Being able to effectively communicate thoughts, concerns and information with team members, supervisor and the client. | Yes |    
+Research and Learning | To be able to independently learn skills that are needed for the project. | Yes |  	  
+Problem Solving | To be able to find the most suitable solutions to problems using the tools and knowledge available. | Yes |  
   
-Professional Capabilities 
-Skill 	Description 	Presence in team 	Plan for upskilling 
-Teamwork 	Working well with other team members by combining strengths and sharing ideas.  	Yes 	Worked on throughout the project. 
-Time Management 	The ability to manage the hours spent on the project to maximize efficiency. 	Yes 	Worked on throughout the project. 
-Feature Driven Development 	A software development process. Will help us to deliver tangible, working software in a timely manner. 	Partially 	Worked on throughout the project. 
-Planning and Organization 	Setting goals and determining the steps necessary to complete them. 	Yes 	Worked on throughout the project. 
+## Professional Capabilities 
+Skill |	Description | Presence in team | Plan for upskilling 
+ --- | --- | --- | ---
+Teamwork | Working well with other team members by combining strengths and sharing ideas.  | Yes | Worked on throughout the project.  
+Time Management | The ability to manage the hours spent on the project to maximize efficiency. | Yes | Worked on throughout the project.  
+Feature Driven Development | A software development process. Will help us to deliver tangible, working software in a timely manner. | Partially | Worked on throughout the project.  
+Planning and Organization | Setting goals and determining the steps necessary to complete them. | Yes | Worked on throughout the project.  
   
-Technical Capabilities 
-Skill 	Description 	Presence in team 	Plan for upskilling 
-Trello 	Web-based project management application. Will be used to organize tasks and keep track of the project. 	Yes 	Worked on throughout the project. 
-Java and JavaScript 	This will be the back-end programming language that will be used for the Online Real time Scoreboard. 	Yes 	Use https://www.w3schools.com/ and other online resources to help us further develop our skills. 
-GitHub 	A web-based version control repository. Will be used to share code for the Online Real time Scoreboard. 	Partially 	Worked on throughout the project. 
-HTML5 	A markup language. Will be used to structure the Online Real time Scoreboard. 	Partially 	Learning more HTML5 during the project through AUT's Web Development Paper. 
- 
-Use https://www.w3schools.com/ and other online resources to help us further develop our skills. 
-OneNote 	Online program used to share documentation for the project with all team members. 	Yes 	Worked on throughout the project. 
+## Technical Capabilities 
+Skill |	Description |	Presence in team |	Plan for upskilling 
+ --- | --- | --- | ---
+Trello |Web-based project management application. Will be used to organize tasks and keep track of the project. | Yes | Worked on throughout the project.  
+Java and JavaScript  | This will be the back-end programming language that will be used for the Online Real time Scoreboard. | Yes | Use https://www.w3schools.com/ and other online resources to help us further develop our skills.  
+GitHub | A web-based version control repository. Will be used to share code for the Online Real time Scoreboard. | Partially | Worked on throughout the project.  
+HTML5 |	A markup language. Will be used to structure the Online Real time Scoreboard. |	Partially | Learning more HTML5 during the project through AUT's Web Development Paper. 
+Use https://www.w3schools.com/ and other online resources to help us further develop our skills.  
+OneNote | Online program used to share documentation for the project with all team members. | Yes | Worked on throughout the project.  
   
-Skill Matrix
+## Skill Matrix
 Please refer to Appendix C
  
-Estimated Costs
- The software will be open source and therefore will be free of additional costs. 
+# Estimated Costs
+ The software will be open source and therefore will be free of additional costs.  
  
-The hardware's cost will be harder to estimate as it will be evaluated through the feasibility study and as the project goes on. Therefore, we will put the maximum amount of allocated funds for hardware as an estimate for now. 
-Phases 	Cost 
-Initiation  	$6,875 
-Planning  	$15, 468.75 
-Executing 	$24,062.50 
-Closing  	$3,437.50 
-Total Cost 	$49,843.75 
+The hardware's cost will be harder to estimate as it will be evaluated through the feasibility study and as the project goes on. Therefore, we will put the maximum amount of allocated funds for hardware as an estimate for now.  
+
+Phases|Cost  
+ --- | ---   
+Initiation  |	$6,875 
+Planning  |	$15, 468.75 
+Executing |	$24,062.50 
+Closing  |	$3,437.50 
+Total Cost |	$49,843.75 
 	
  
-Project Roles 	Members 	Cost per hour 
-Project Manager 	Vinicius 	$45 
-Chief Architect 	Hayley 	$50 
-Development Manager 	Karanjit 	$40 
-Build Engineer 	Jin 	$30 
-Lead Tester 	Alex 	$30 
+Project Roles |	Members |Cost per hour  
+ --- | --- | ---  
+Project Manager |Vinicius |$45  
+Chief Architect |Hayley |$50  
+Development Manager |Karanjit |	$40  
+Build Engineer |Jin |$30  
+Lead Tester |Alex |$30  
  
   
-Costs 	Team 	GST 	Supervisor 	GST 	Hardware 	Total Costs 
-Cost per hour 	$195 	$29.25 	$142 	$21.30  	N/A 	$387.55 
-Cost per day 	$278.60 	$41.80 	$20.30 	$3.05 	N/A 	$343.75 
-Cost per week 	$1,950 	$292.50 	$142 	$21.30 	N/A 	$2,405.80 
-Total Costs 	$58,500 	$8,775 	$4,260 	$639 	$20,000 	$82,124 
+Costs |	Team |	GST |	Supervisor |	GST |	Hardware |	Total Costs  
+ --- | --- | --- | --- | --- | --- | ---
+Cost per hour |	$195 |	$29.25 |$142 |	$21.30  |	N/A |	$387.55  
+Cost per day |	$278.60 |$41.80 |$20.30 |$3.05 |	N/A |	$343.75  
+Cost per week |	$1,950 |$292.50 |	$142 |	$21.30|	N/A |	$2,405.80  
+Total Costs |	$58,500 |$8,775 |$4,260 |$639 |	$20,000 |$82,124  
  
-•	All values are rounded up where appropriate. 
-•	For overlapping roles, the highest cost is paid out. 
-•	There are 5 team members. 
-•	Each team member contributes 300 hours of work throughout the project. 
-•	There are 30 weeks total for this project. 
-•	Training costs are not included for now. This will be evaluated and added in a future revision.
+•	All values are rounded up where appropriate.  
+•	For overlapping roles, the highest cost is paid out.  
+•	There are 5 team members.  
+•	Each team member contributes 300 hours of work throughout the project.  
+•	There are 30 weeks total for this project.  
+•	Training costs are not included for now. This will be evaluated and added in a future revision.  
 
  
-Disclaimer
- Please refer to appendix D
-References
-Abrahamsson, P., Salo, O., Ronkainen, J., & Warsta, J. (2002). Agile software development methods: 	Review and analysis. Espoo, Finland: VTT Publications. 
-Buchan, J. (2016). Lean Thinking and Kanban [PowerPoint slides] Software Engineering 	ENSE701. Retrieved from Auckland University of Technology Blackboard 	website:  https://blackboard.aut.ac.nz/ 
+# Disclaimer
+ Please refer to appendix D  
+
+# References
+Abrahamsson, P., Salo, O., Ronkainen, J., & Warsta, J. (2002). Agile software development methods: _Review and analysis. _ Espoo, Finland: VTT Publications. 
+Buchan, J. (2016). _Lean Thinking and Kanban_ [PowerPoint slides] Software Engineering 	ENSE701. Retrieved from Auckland University of Technology Blackboard 	website:  https://blackboard.aut.ac.nz/ 
 Palmer, S. R., & Felsing, J. M. (2002). A Practical Guide to Feature-Driven Development. Upper 	Saddle River, NK, Prentice-Hall. 
-What are the Software Development Life Cycle (SDLC) phases? (n.d.). Retrieved May 22, 2017, from 	http://istqbexamcertification.com/what-are-the-software-development-life-cycle-sdlc-	phases/
+_What are the Software Development Life Cycle (SDLC) phases?_ (n.d.). Retrieved May 22, 2017, from 	http://istqbexamcertification.com/what-are-the-software-development-life-cycle-sdlc-phases/
 
  
-Appendix
-Appendix A
+# Appendix
+## Appendix A
  
-
- 
- 
- 
- 
-
-
-
-
-
-
-
-
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_1.png)
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_2.png)
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_3.png)
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_4.png)
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_5.png)
  
-Appendix B
+## Appendix B
  
-
-
-
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixB_1.png)
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixB_2.png)
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixB_3.png)
 
 
  
 ## Appendix C
 **Key:** 
-**Nu** = Never used; **Tried**= Used few times \ can get around it; 
+**Tried**= Used few times \ can get around it; 
 **OK** = Have some knowledge; **Conf** = Feels comfortable  
 
 **Skill Matrix**  
 
-Group | Skill Expertise | Vini | - | - | - | Hayley | - | - |  - | Karanjit | - | - | - | Jin | - | - | - | Alex | - | - | -    
- --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
- ---- | - | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf | Nu | Tried | Ok | Conf  
-Application Server | Apache | | x | | | | | | | | | | | | | | | x | |   	 	 	 	 	 	 	 	 	 	 	 	 	 	 		 	 
-Database | Oracle 11g Database | | x | | | | | | | | x | | | | x | | | x | |   
- --- | MySQL | | | | | | x | | | | x | | | | | | | x | |    
-Web Technology | ASP.NET | | | | | | | | | | | | | | | | | | |    	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
- --- | HTML/XHTML 1.1/CSS 2.0 | | | | | | | | | | x | | | | | | | | |    	 	 	 	 	 	 	 	  	 	 	 	 	 	 	 	 	 
- --- | HTML5\CSS3 | | | x | | | | | | | | | | | | | | | |   
- --- | XML/XSLT | | x | | | | | | | | x | | | | | | | | |    
-Mobile Computing | Android | | x | | | | x | | | | x | | | | | | | | x |    
- --- | IOS | | | | | | | | | | | | | | | | | x | |   	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
- --- | Windows | | | | | | | | | | | | | | | | | | |   
-Languages / Development Tools | C | | x | | | | | | | | | x | | | | | | | |   
- --- | C++ | | | | | | | | x | | | | | | x | | | | | x   	 	 	 	 	 	 
- --- | JAVA | | | x | | | | | x | | | | x | | | x | | | | x   	 	 	 	
- --- | C# | | x | | | | | x | | | | | | | | x | | | | x  
- --- | Python | | | | | | | | | | x | | | | x | | | | |   
- --- | PHP | | x | | | | | x | | | x | | | | x | | | x | |   
- --- | Javascript | | x | | | | | | | | x | | | | x | | | x | |    
- --- | Ruby | | x | | | | | | | | x | | | | x | | | x | |   
-Project Management Tools | MS PROJECT  | x | | | | | | | | x | | | | x | | | x | |   
- --- | Trello | | x | | | | | | | | x | | | | x | | | x | |  
-Multimedia | ADOBE PHOTOSHOP | | x | | | | | | | | x | | | | x | | | x | |    	 	 	 	 	 	 	 
- --- | AFTER EFFECTS | | x | | | | | | | | x | | | | x | | | x | |    
- --- | ADOBE ILLUSTRATOR | | x | | | | | | | | x | | | | x | | | x | |   
- --- | PREMIER | | x | | | | | | | | x | | | | x | | | x | |    
-QA Expertise | White Box Testing | | x | | | | | | | | x | | | | x | | | x | |    
- --- | Black Box Testing | | x | | | | | | | | x | | | | x | | | x | |   	 	 	 	 	 	 	
- --- | Performance Testing | | x | | | | | | | | x | | | | x | | | x | |   
+Group | Skill Expertise | Vini | - | - | Hayley | - |  - | Karanjit | - | - | Jin | - | - | Alex | - | -    
+ --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- | ---
+ ---- | - | Tried | Ok | Conf | Tried | Ok | Conf | Tried | Ok | Conf | Tried | Ok | Conf | Tried | Ok | Conf  
+**Application Server** | Apache | x | | | | | | | | | | | | x | |   	 	 	 	 	 	 	 	 	 	 	 	 	 	 		 	 
+**Database** | Oracle 11g Database | x | | | | | x | | | x | | | x | |  
+ --- | MySQL | | | | | x | | x | | | | | | x | |    
+**Web Technology** | ASP.NET | | | | | | | | | | | | | | |  	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
+ --- | HTML/XHTML 1.1/CSS 2.0 | | | | | | | x | | | | | | | |	 	 	 	 	 	 	 	  	 	 	 	 	 	 	 	 	 
+ --- | HTML5\CSS3 | | x | | | | | | | | | | | | |  
+ --- | XML/XSLT | x | | | | | | x | | | | | | | |    
+**Mobile Computing** | Android | | x | | | x | | | | | | | | | x |
+ --- | IOS | | | | | | | | | | | | | x | |  	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 
+ --- | Windows | | | | | | | | | | | | | | | 
+**Languages / Development Tools** | C | x | | | | | | | x | | | | | | |
+ --- | C++ | | | | | | x | | | | x | | | | | x	 	 	 	 	 	 
+ --- | JAVA | | x | | | | x | | | | x | | | | | x	 	 	 	
+ --- | C# | x | | | | x | | | | | | | | | |
+ --- | Python | | | | | | | x | | | x | | | | | 
+ --- | PHP | x | | | | x | | x | | | x | | | | |  
+ --- | Javascript | x | | | x | | | x | | | | | | | | 
+ --- | Ruby | | | | x | | | | | | | | | | |  
+**Project Management Tools** | MS PROJECT | | x | | | | x | x | | | x | | | | |
+ --- | Trello | | | x | | x | | | | x | | | x | | | x
+**Multimedia** | ADOBE PHOTOSHOP | | | | | | x | | x | | | | | x | | 	 	 	 	 	 	 	 
+ --- | AFTER EFFECTS | | | | | x | | | | | | | | | |     
+ --- | ADOBE ILLUSTRATOR | | | | x | | | x | | | | | | | |  
+ --- | PREMIER | | | | | | x | | | | | x | | | |    
+**QA Expertise** | White Box Testing | | | | | x | | | | | | | | x | |  
+ --- | Black Box Testing | | | | | x | | | | | | | | x | |  	 	 	 	 	 	 	
+ --- | Performance Testing | | | | x | | | | | | | | | | |  
 
-Appendix D
-
-
-Auckland University of Technology
-Bachelor of Computer & Information Sciences
-Research & Development Project 	
-Disclaimer:
-Clients should note the general basis upon which the Auckland University of Technology undertakes its student projects on behalf of external sponsors:
-While all due care and diligence will be expected to be taken by the students, (acting in software development, research or other IT professional capacities), and the Auckland University of Technology, and student efforts will be supervised by experienced AUT lecturers, it must be recognised that these projects are undertaken in the course of student instruction. There is therefore no guarantee that students will succeed in their efforts.
-This inherently means that the client assumes a degree of risk.  This is part of an arrangement, which is intended to be of mutual benefit.  On completion of the project it is hoped that the client will receive a professionally documented and soundly constructed working software application, some part thereof, or other appropriate set of IT artefacts, while the students are exposed to live external environments and problems, in a realistic project and customer context.
-In consequence of the above, the students, acting in their assigned professional capacities and the Auckland University of Technology, disclaim responsibility and offer no warranty in respect of the “technology solution” or services delivered, (e.g. a “software application” and its associated documentation),both in relation to their use and results from their use.
+## Appendix D
 
 
+### Auckland University of Technology  
+### Bachelor of Computer & Information Sciences  
+### Research & Development Project 	
+**Disclaimer:**  
+**Clients should note the general basis upon which the Auckland University of Technology undertakes its student projects on behalf of external sponsors:**  
+
+_While all due care and diligence will be expected to be taken by the students, (acting in software development, research or other IT professional capacities), and the Auckland University of Technology, and student efforts will be supervised by experienced AUT lecturers, it must be recognised that these projects are undertaken in the course of student instruction. There is therefore no guarantee that students will succeed in their efforts._  
+
+_This inherently means that the client assumes a degree of risk.  This is part of an arrangement, which is intended to be of mutual benefit.  On completion of the project it is hoped that the client will receive a professionally documented and soundly constructed working software application, some part thereof, or other appropriate set of IT artefacts, while the students are exposed to live external environments and problems, in a realistic project and customer context._  
+
+_In consequence of the above, the students, acting in their assigned professional capacities and the Auckland University of Technology, disclaim responsibility and offer no warranty in respect of the “technology solution” or services delivered, (e.g. a “software application” and its associated documentation),both in relation to their use and results from their use._  
 
 
-Team Agreement
-Code of Conduct:  We will: 
-•	Plan out our work to avoid problems with conflicting work and prevent any possible issues 
-•	Communicate openly with the other team members to keep them informed of their work regarding the project. 
-•	Put in our fair share of work and be open to guiding or assisting others if needed. 
-•	Be respectful to the work and ideas of fellow group members and provide constructive criticism. 
-•	Work to attain a quality final product to present. 
+
+
+## Team Agreement
+**Code of Conduct:**  We will:  
+•	Plan out our work to avoid problems with conflicting work and prevent any possible issues.  
+•	Communicate openly with the other team members to keep them informed of their work regarding the project.  
+•	Put in our fair share of work and be open to guiding or assisting others if needed.  
+•	Be respectful to the work and ideas of fellow group members and provide constructive criticism.  
+•	Work to attain a quality final product to present.  
   
-Participation: We will: 
-•	Work to ensure we meet our personal and group deadlines efficiently. 
-•	Encourage each other and provide useful feedback which can be applied. 
-•	Inform the group of our current status with our work. 
-•	Present ideas to the group in an understandable and sensible manner. 
-•	Communicate if any interruptions will be made to the team. 
-•	Mark cards on Trello that we are working on to avoid confusion. 
-•	Move cards on Trello through different phases (In development, In testing, Done) to show progress. 
+**Participation:** We will:  
+•	Work to ensure we meet our personal and group deadlines efficiently.  
+•	Encourage each other and provide useful feedback which can be applied.  
+•	Inform the group of our current status with our work.  
+•	Present ideas to the group in an understandable and sensible manner.  
+•	Communicate if any interruptions will be made to the team.  
+•	Mark cards on Trello that we are working on to avoid confusion.  
+•	Move cards on Trello through different phases (In development, In testing, Done) to show progress.  
  
-Communication: We will: 
-•	Include the entire team in all correspondence regarding the project, whether through email, Slack, GitHub, or other means. 
-•	Primarily use Slack for communication within the team. Texting or calling is the first alternative to Slack. 
-•	Use GitHub to show progress on the project. 
-•	Use emails to communicate with people outside of our group (e.g. Supervisor, Client). 
-•	Notify the team on Slack when a task is started and finished to keep everyone on the same page. 
-•	Provide a response to communication in a reasonable timeframe (24 hours). 
-•	Work towards finding a solution rather than making excuses. 
-•	Ask others for help when things are not clear or may be misunderstood. 
-•	Keep discussion regarding the project related to our work . 
+**Communication:** We will:  
+•	Include the entire team in all correspondence regarding the project, whether through email, Slack, GitHub, or other means.  
+•	Primarily use Slack for communication within the team. Texting or calling is the first alternative to Slack.  
+•	Use GitHub to show progress on the project.  
+•	Use emails to communicate with people outside of our group (e.g. Supervisor, Client).  
+•	Notify the team on Slack when a task is started and finished to keep everyone on the same page.  
+•	Provide a response to communication in a reasonable timeframe (24 hours).  
+•	Work towards finding a solution rather than making excuses.  
+•	Ask others for help when things are not clear or may be misunderstood.  
+•	Keep discussion regarding the project related to our work .  
  
-Problem Solving: We will: 
-•	Work together as a unit to overcome our problems. 
-•	Provide each other with fair constructive criticism. 
-•	Use feedback to help on improving our overall product. 
+**Problem Solving:** We will:  
+•	Work together as a unit to overcome our problems.  
+•	Provide each other with fair constructive criticism.  
+•	Use feedback to help on improving our overall product.  
  
 
-Meeting Guidelines: We will: 
-•	Participate as a team regularly during our agreed meeting times. 
-•	Keep a record of our team meetings and have it available for all members. 
-•	Be prepared for our meetings, with an agenda and plan of action. 
-•	Provide 24 hours’ notice if unavailable or a situation arises without warning. 
-•	Keep a document of any major or minor issues that may arise and have it available with for all members. 
-•	Provide 48 hours' notice to schedule an additional meeting with the team to allow members to prepare. 
-•	Reach meetings no later than 15 minutes.  
-•	Notify the team on Slack if we might be late to the meeting. 
-•	Conduct weekly meetings on Tuesday at AUT. Exact times will vary. 
+**Meeting Guidelines:** We will:  
+•	Participate as a team regularly during our agreed meeting times.  
+•	Keep a record of our team meetings and have it available for all members.  
+•	Be prepared for our meetings, with an agenda and plan of action.  
+•	Provide 24 hours’ notice if unavailable or a situation arises without warning.  
+•	Keep a document of any major or minor issues that may arise and have it available with for all members.  
+•	Provide 48 hours' notice to schedule an additional meeting with the team to allow members to prepare.  
+•	Reach meetings no later than 15 minutes.   
+•	Notify the team on Slack if we might be late to the meeting.  
+•	Conduct weekly meetings on Tuesday at AUT. Exact times will vary.  
  
-Roles and Responsibilities: 
+**Roles and Responsibilities:**  
 
-•	Vinicius Alves 
-o	Project Manager 
-o	Recording meeting minutes; Guide meetings; Allocate tasks 
+•	Vinicius Alves  
+o	Project Manager  
+o	Recording meeting minutes; Guide meetings; Allocate tasks  
  
-•	Karanjit Gahunia 
-o	Development Manager 
-o	Arrange and book meeting rooms ; Post meeting summaries in Slack ; Communicate with Supervisor 
+•	Karanjit Gahunia  
+o	Development Manager  
+o	Arrange and book meeting rooms ; Post meeting summaries in Slack ; Communicate with Supervisor  
  
-•	Hayley-Belle Cleverdon 
-o	Chief Architect 
-o	Technical Writer 
-o	Proof-read and confirm details of meeting summaries 
+•	Hayley-Belle Cleverdon  
+o	Chief Architect  
+o	Technical Writer  
+o	Proof-read and confirm details of meeting summaries  
  
-•	Alex Lu 
-o	Inform client of milestones, issues and arrange meetings with client; 
-o	Write agenda for meeting with supervisor(moderator) and client 
+•	Alex Lu  
+o	Inform client of milestones, issues and arrange meetings with client;  
+o	Write agenda for meeting with supervisor(moderator) and client  
  
-•	Seung-Kyu Jin 
-o	Build Engineer 
-o	Post weekly summaries of tasks conducted by the team. 
+•	Seung-Kyu Jin  
+o	Build Engineer  
+o	Post weekly summaries of tasks conducted by the team.  
  
-All team members will be developers and testers.
-
+All team members will be developers and testers.  
 
 
 

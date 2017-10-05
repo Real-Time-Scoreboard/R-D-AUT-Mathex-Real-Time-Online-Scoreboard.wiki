@@ -351,7 +351,7 @@ Solution 2|$3.33|$12.41 (per year)
 AirScoreboard|$0.00|$140.89 (total – for 100 devices)  
 Rise|$27.65|$27.65 (yearly, by cancelling after 1 month)  
 
-_* Currency converted to NZD 25/05/17 – this does not include conversion charges. _ 
+_ * Currency converted to NZD 25/05/17 – this does not include conversion charges._  
 
 Note that these costs only account for the running costs. There might be additional costs such as electricity, internet, hardware (for the network and devices for markers), etc. Those costs are difficult to estimate since they largely depend on other factors such as how the system is implemented.  
 
@@ -616,7 +616,7 @@ Poster|3/11/17
 Reflective Report|3/11/17  
 Portfolio and Final Product|3/11/17  
 
-_* Please see the complete Project plan for further details  _
+_ *Please see the complete Project plan for further details_  
 
 
 # Risk and Recommendations  
@@ -800,7 +800,7 @@ This quote was provided by PB Tech on the 23rd May of 2017. Please note that som
 
 Description|Qty|Unit Price|Node Price 
  ---|---|---|---
-Database Server	| | |  	  	 
+**Database Server**	| | |  	  	 
 1028R-WC1RT Barebone|1|$2,466.30|$2,466.30   
 Intel Xeon E5-2620 v4 2.1GHz Processor, 8Core/16Thread|2|$590.00|$1,180.00  
 Crucial 16GB DDR4 |8| $245.00 	|$1,960.00  
@@ -809,9 +809,8 @@ Intel SSD DC S3520 Series, 150GB |2|$150.00 |$300.00
 CacheVault Supercapacitor |1| $371.48 |$371.48  
 Mounting Bracket|1| $59.48 |$59.48  
 Labour|2| $60.00 |$120.00  
- 	 ---| |	 Node Subto. | $10,643.16  
-
-Reverse Proxy Server | | |    	 	 	 
+ ---| |	Node Subto. | $10,643.16  
+**Reverse Proxy Server** | | |    	 	 	 
 1028R-WC1RT Barebone	|1	| $2,466.30 	| $2,466.30  
 Intel Xeon E5-2620 v4 2.1GHz Processor, 8Core/16Thread	 |2	 |$590.00 	| $ 1,180.00   
 Crucial 16GB DDR4 	|8	 |$245.00 	 |$1,960.00   
@@ -820,9 +819,8 @@ Intel SSD DC S3520 Series	|2	| $150.00 	| $300.00
 CacheVault Supercapacitor 	|1	| $371.48 	| $371.48  
 Mounting Bracket	|1	| $ 59.48 	| $59.48  
 Labour	|2	 |$60.00 	| $120.00  
- 	---| | 	 Node Subto. |	 $8,709.00  
-
-Application Server | | |  	 	 	 
+ ---| |  Node Subto. |	$8,709.00  
+**Application Server** | | |  	 	 	 
 1028R-WC1RT Barebone	|1	| $2,466.30 	| $2,466.30  
 Intel Xeon E5-2620 v4 2.1GHz Processor, 8Core/16Thread|	2	| $590.00 	| $1,180.00  
 Crucial 16GB DDR4	|8	| $245.00 	| $1,960.00  
@@ -831,8 +829,7 @@ Intel SSD DC S3520 Series	|2	| $150.00 	| $300.00
 CacheVault Supercapacitor	|1	| $371.48 	| $371.48  
 Mounting Bracket	|1	| $59.48 	| $59.48  
 Labour	|2	| $60.00 	| $120.00  
- 	 	---| | Node Subto. 	| $8,709.00  
-			
+ ---| | Node Subto. 	| $8,709.00  
 Total| | |	$ 28,061.16  
 
 # Appendix B  
@@ -841,7 +838,7 @@ This quote is a modification of Appendix A to reflect the suggestion in the hard
 
 Description	| Qty	|  Unit Price 	|  Node Price  
  ---|---|---|---
-Server	| | |  	 	 
+**Server**| | |  	 	 
 5018R-M Barebone, 1U	|1	| $1,227.00 |	 $1,227.00  
 Intel Xeon E5-2620 v4 2.1GHz Processor, 8Core/16Thread|	1	| $590.00 	| $590.00  
 Crucial 16GB DDR4 |	4	| $245.00 	| $980.00  
@@ -850,9 +847,8 @@ Intel SSD DC S3520 Series, 150GB |1	|$150.00 |$150.00
 CacheVault Supercapacitor |0	|$371.48 |$0                
 Mounting Bracket |0	|$59.48 |$0               
 Labour	|2	| $60.00 	| $120.00  
- 	 ---| |	 Node Subto. |	 $4,462.30  
-
- Total 	| | | $ 4,462.30 
+ ---| |	 Node Subto. |	 $4,462.30  
+Total 	| | | $ 4,462.30 
 
  
 # Appendix C

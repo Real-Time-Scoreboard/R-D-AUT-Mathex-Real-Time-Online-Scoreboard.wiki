@@ -2,6 +2,7 @@
 
 **Versions**  
 Author | Changes | Version  
+ --- | --- | ---  
 Vini | Quality plan for the project created | 1.0  
  	 	 	 	 	 
 ## 1.0 Quality Assurance Plan	
@@ -36,6 +37,7 @@ Testing and the ensuring of a high-quality product will be continued to be perfo
 ### 2.1 Roles and Responsibilities  
 
 Role | Name | Organization | QA Responsibility | Stage Exit Function  
+ --- | --- | --- | --- | ---  
 Project Sponsor | Robin Hankin | AUT | Provides feedback on whether project solution solves the problem domain. | Approve  
 Project Supervisor | Nikola Kasabov | AUT | Audits and approves project deliverables from QA perspective. Reviews plans and deliverables for compliance with applicable standards. Provides guidance and assistance on process matters.	| Approve  
 Quality Assurance Manager | Hayley-Belle Cleverdon | Project Team Member | Ensures consistent presentation and quality of information in all documentation distributed. Ensures all work is completed to the standards outlined in 1.2. Ensures the implementation of activities to ensure the quality of work completed. | Validate, Conduct  

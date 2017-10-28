@@ -1,10 +1,10 @@
-#Quality Assurance Plan
+# Quality Assurance Plan
 
 **Versions**  
 Author | Changes | Version  
 Vini | Quality plan for the project created | 1.0  
  	 	 	 	 	 
-##1.0 Quality Assurance Plan	
+## 1.0 Quality Assurance Plan	
  	 	 	 	 
 This document outlines the Quality Assurance Plan (QAP) for the ‘Real-Time Score Board’ project undertaken as a level 7 Research and Development project at AUT University in 2017. It describes which policies will be implemented and how the project management teams plans to meet the quality requirements of the project.  
  
@@ -12,7 +12,8 @@ The Quality Assurance Plan (QAP) ensures that the product is created to a high s
 
 The QAP is to be used by the project management team and stakeholders, both as a guideline for how to ensure the product is of a high quality but also as a form of verification that quality has been at the forefront of the development process.  
 
-#1.1 Standards  
+# 1.1 Standards  
+
 * Documents completed must be completed to a comprehensive and authentic standard that satisfies the Project Team and can be understood by the Project Sponsor.  
 * Team members must comply with the AUT Student Behaviour Policy.  
 * Team members must comply with the [PMI Code of Ethics and Professional Conduct Link.](https://www.pmi.org/about/ethics/code)  
@@ -30,8 +31,9 @@ Testing and the ensuring of a high-quality product will be continued to be perfo
 * Well defined roles and responsibilities.  
 * In-depth and quality auditing of product deliverables and project documentation.  
  
-##2.0 Management  
-#2.1 Roles and Responsibilities  
+## 2.0 Management  
+ 
+### 2.1 Roles and Responsibilities  
 
 Role | Name | Organization | QA Responsibility | Stage Exit Function  
 Project Sponsor | Robin Hankin | AUT | Provides feedback on whether project solution solves the problem domain. | Approve  
@@ -40,8 +42,9 @@ Quality Assurance Manager | Hayley-Belle Cleverdon | Project Team Member | Ensur
 Project Manager	| Vinicius Alves | Project Team Member | Monitors PMS, and maintains minutes and notes to ensure information acted upon is both current and accurate. Audits and approves project documentation and plans. Provides feedback and QA in relation to each completed phase. | Conduct, Approve  
 Project Team | All team members	| Project Team | Monitors implementation of documentation and work, adhering to the standards outlined in 1.2 | Approve  
    
-##3.0 Quality Assurance Procedures  
-###3.1 Review Process  
+## 3.0 Quality Assurance Procedures  
+
+### 3.1 Review Process  
 
 Definition of Reviews: Relates to reviewing the project itself, a document or procedure. These reviews are informal and don’t require the creation of a report.  
 
@@ -58,19 +61,19 @@ Definition of Audits: Relates to the comparing of project documents to the QAP. 
 
 The QA Manager is responsible for formally documenting the result of the audit in a compliance report. Areas of non-compliance are to be addressed and passed on to the project supervisor for further insight on how to be fixed.  
 
-###3.3 Evaluation Process  
+### 3.3 Evaluation Process  
 
 Reviews are to be considered accepted if the result of the review is a pass. If a review fails and is accepted by the QA manager, approval from Project Supervisor may be needed.  
 
-###3.4 Process Improvement  
+### 3.4 Process Improvement  
 
 The goal of QA reviews and audits is to ensure processes undertaken within the project are adhered to. These guidelines are in place to establish a high congruity between what is promised and what is delivered.  
 
 As a result, procedures should also be under revision to ensure they complete their goal, and if not, the QA manager should be involved in altering procedures to ensure a streamlined, high-quality result.  
 
-##4.0 Problem Reporting Procedures  
+## 4.0 Problem Reporting Procedures  
 
-###4.1 Noncompliance Reporting Procedures  
+### 4.1 Noncompliance Reporting Procedures  
 
 Incidents of non-compliance in documentation and work in reviews shall be addressed between the reviewing team member and the members whose work fell short of the quality required. It is then that team members increase the quality of work to an acceptable standard or seek help in attaining that standard. Failure to do either of the above shall be addressed by the quality assurance manager with the involvement of the project supervisor at the quality assurance manager’s discretion.  
 

@@ -1,6 +1,7 @@
 # Quality Assurance Plan
 
-**Versions**  
+### Versions  
+
 Author | Changes | Version  
  --- | --- | ---  
 Vini | Quality plan for the project created | 1.0  

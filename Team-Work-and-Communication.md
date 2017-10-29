@@ -931,6 +931,42 @@ Delegate domains | Hayley-Belle | 29-08-17
 
 ***
 
+## Ramon Lewish Meeting  
+
+Date of Meeting:  | (29/08/17)  
+ --- | ---  
+Time: |  15:00 to 16:30
+Meeting Facilitator: |  Ramon Lewis
+Location: |  AUT University
+
+Attendees | Present |  Not present (reason)  
+ --- | --- | ---  
+Vinicius Alves | yes |  
+Hayley-Belle Cleverdon | yes |  
+Karanjit Gahunia | yes |    
+Seung-Kyu Jin  | yes |   
+Alex Lu  | yes |    
+
+
+Meeting Objective | Completed | New due date: | Responsible:  
+ --- | --- | --- | ---  
+Gain knowledge about alternative hardware solutions  | yes | | group  
+
+**Meeting Agenda**  
+
+Action Item | Assigned To | Due Date  
+ --- | --- | ---   
+Document Ramon's solution | group | 03-11-17  
+
+**Details\Points Made**
+- Ramon has a lot of knowledge to share, however we have not set any deadlines for the tasks he has laid out. We do not have enough time to begin researching other solutions, and instead we need to focus on development.  
+- Raspberry Pi's could be used in a mesh network as a cheaper hardware solution, which is what the client wants.  
+- Ramon shared his success with his R&D paper, but is also coming off like we'd be performing testing for his current research paper.  
+
+
+***
+
+
 ## Slack Chat, FDD  
 
 Date of Meeting:  | (29/08/17)  

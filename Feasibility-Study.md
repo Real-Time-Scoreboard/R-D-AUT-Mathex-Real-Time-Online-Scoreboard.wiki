@@ -1,3 +1,50 @@
+# Versions
+
+Version | Author | Notes |  
+ --- | --- | ---  
+0.0.1	|Vini		| Hardware Requirements: Start  
+0.0.2	|Hayley-Belle	| 	Cloud Solutions: Start, draft version  
+0.0.3	|Hayley-Belle	| 	Cloud Solutions: Added pre-made app solutions and total costs  
+0.0.4	|Hayley-Belle	 |	Cloud Solutions: Rationale done. Needs total review  
+0.0.5	|Karanjit	| 	Addition of WLAN study  
+0.0.6	|Alex		|Legal Study: Draft  
+0.0.7	|Vini		|Hardware Specifications: Initialization of report   
+0.0.8	|Vini		|Start of other considerations for hardware implementation  
+0.0.9	|Karanjit	|	Venue Infrastructure: Initial upload   
+0.0.10	|Vini		|Conclusion and summary of hardware implementation options  
+0.0.11	|Vini		|Advantages and disadvantages of system implementation types  
+0.0.12	|Vini		|Update to application solutions  
+0.0.13	|Vini		|Update hardware requirements  
+0.0.14	|Vini		|Update\new section " What we think will be necessary"   
+0.1.0	|Vinicius|		Final feasibility study compilation draft.  
+0.1.1	|Hayley-Belle	|	Significant changes to wording - grammar corrections etc, all highlighted.  
+0.1.2	|Karanjit|		Edited infrastructure section of system implementation  
+0.1.3	|Karanjit|		Proof-read edits to technical assessment intro  
+0.1.4	|Alex	|	Added Operational and legal study to feasibility study  
+0.1.5	|Vinicius	|	Various Edits  
+0.1.6	|Alex		 |Update Operational Study  
+0.1.7	|Vinicius	|	Transferred all sections from OneNote to comply with team decision.   
+0.1.8	|Vinicius	|	Various Edits  
+0.1.9	|Vinicius	|	Conclusion draft and edits  
+0.1.10	|Alex		|Update Operational Study  
+0.1.11	|Karanjit	|	Edited intro and venue infrastructure sections  
+0.1.12	|Hayley-Belle	|	Issues identified: draft  
+0.1.13	|Hayley-Belle	|	Issues identified: referenced  
+0.1.14	|Karanjit	|	Various edits and comments  
+0.1.15	|Hayley-Belle	|	Added comments, made a couple minor grammatical edits  
+0.1.16	|Karanjit	|	Finished proofread. Added comments, license changes and references.  
+0.1.17	|Jin	|	Legal study edits  
+0.1.18	|Karanjit	|	Formatted document  
+0.1.19	|Jin	|	Legal Study: Added more license options  
+0.1.20	|Vinicius	|	Included Appendices A,B,C and MATHEX Comp. activity diagram into the report. New sections.  
+0.1.21	|Vinicius	|	Conclusion written, Resources and Schedule Written  
+0.1.22	|Karanjit	|	Proofread/commented recommendation and conclusion  
+0.1.23	|Hayley-Belle	|	Added comments and made minor edits to my sections as suggested.  
+0.1.24	|Karanjit	|	Fixed table of contents. Formatting complete.  
+1.0.0	|Hayley-Belle	|	Final edits, is presentable.  
+
+
+
 # Table of Contents
 Project Description 
 Project Overview  

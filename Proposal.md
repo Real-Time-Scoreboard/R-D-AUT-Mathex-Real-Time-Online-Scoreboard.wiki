@@ -1,5 +1,26 @@
 # Real-time Online Scoreboard Proposal  
  
+## Versions  
+
+Version	|Author(s)|	Notes  
+ --- | --- | ---  
+0.1	|Vinicius, Karanjit	|Addition of project Rationale  
+0.2	|Hayley-Belle |	Feature Driven Development methodology chosen for project  
+0.3	|Vinicius, Alex, Hayley-Belle	| Addition of Project Scope and Objectives  
+0.4	|Jin|	Addition of team Skills and Knowledge involved  
+0.5	|Karanjit|	Addition of Stakeholder chart  
+0.6	|Vinicius, Hayley-Belle|	Terms of Reference  
+0.7	|Alex	|Addition of Costs involved and Risk management plan  
+0.8	|Vini	|Project plan added  
+0.9	|Hayley-Belle	|Project Approach finalized  
+0.10	|Karanjit	|Addition of Quality management plan  
+0.11	|Jin	|Communications management plan added  
+1.0	|Hayley-Belle, Vinicius |	Project proposal finalized and presented  
+1.1	|Hayley-Belle	|Various Edits  
+1.2	|Hayley-Belle, Vinicius & Karanjit |	Changes made based on recommendations  
+2.0	|Karanjit |	Final compilation of edits  
+
+
 ## Table of Contents  
 - **I.    Terms of Reference**  
 - Project Objective  

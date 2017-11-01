@@ -400,7 +400,7 @@ Solution 2|$3.33|$12.41 (per year)
 AirScoreboard|$0.00|$140.89 (total – for 100 devices)  
 Rise|$27.65|$27.65 (yearly, by cancelling after 1 month)  
 
-_ * Currency converted to NZD 25/05/17 – this does not include conversion charges._  
+_\*Currency converted to NZD 25/05/17 – this does not include conversion charges._  
 
 Note that these costs only account for the running costs. There might be additional costs such as electricity, internet, hardware (for the network and devices for markers), etc. Those costs are difficult to estimate since they largely depend on other factors such as how the system is implemented.  
 
@@ -645,8 +645,8 @@ Our team will be able to present a final version of the feasibility study, and a
 
 Our schedule for building a prototype:  
 Provisional Milestones | Finish  
- --- | --- 
-Stage 0 |28/07/17
+ --- | ---  
+Stage 0 |28/07/17  
 Plan - design of project model complete	| 28/07/17  
  Stage 1 |11/08/17  
 Framework and Database setup complete|11/08/17  
@@ -665,7 +665,7 @@ Poster|3/11/17
 Reflective Report|3/11/17  
 Portfolio and Final Product|3/11/17  
 
-_ *Please see the complete Project plan for further details_  
+_\*Please see the complete Project plan for further details_  
 
 
 # Risk and Recommendations  
@@ -847,8 +847,8 @@ Guided and provided knowledge about network infrastructure and ways to approach 
 
 This quote was provided by PB Tech on the 23rd May of 2017. Please note that some fields were excluded and part descriptions were kept to their minimum for the purpose of this report. An Excel spreadsheet is available containing the full information.  
 
-Description|Qty|Unit Price|Node Price 
- ---|---|---|---
+Description|Qty|Unit Price|Node Price  
+ ---|---|---|---  
 **Database Server**	| | |  	  	 
 1028R-WC1RT Barebone|1|$2,466.30|$2,466.30   
 Intel Xeon E5-2620 v4 2.1GHz Processor, 8Core/16Thread|2|$590.00|$1,180.00  
@@ -886,7 +886,7 @@ Total| | |	$ 28,061.16
 This quote is a modification of Appendix A to reflect the suggestion in the hardware specification section. Please note that some fields were excluded and part descriptions were kept to their minimum for the purpose of this report. An excel spreadsheet is available containing all details.  
 
 Description	| Qty	|  Unit Price 	|  Node Price  
- ---|---|---|---
+ ---|---|---|---  
 **Server**| | |  	 	 
 5018R-M Barebone, 1U	|1	| $1,227.00 |	 $1,227.00  
 Intel Xeon E5-2620 v4 2.1GHz Processor, 8Core/16Thread|	1	| $590.00 	| $590.00  
@@ -897,7 +897,7 @@ CacheVault Supercapacitor |0	|$371.48 |$0
 Mounting Bracket |0	|$59.48 |$0               
 Labour	|2	| $60.00 	| $120.00  
  ---| |	 Node Subto. |	 $4,462.30  
-Total 	| | | $ 4,462.30 
+Total 	| | | $ 4,462.30  
 
  
 # Appendix C

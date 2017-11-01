@@ -1,5 +1,3 @@
-# Quality Assurance Plan
-
 ### Versions  
 
 Author | Changes | Version  

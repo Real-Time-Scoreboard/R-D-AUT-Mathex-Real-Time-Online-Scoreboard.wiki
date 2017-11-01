@@ -26,6 +26,8 @@ Version | Author | Notes
 
 This model links up the logic of all domains through various types of diagrams. Useful for gaining an understanding of how the system works.  
 
+***  
+
 # Admin Domain  
 This domain contains the functions of the system that an administrator user will use to set up the scoreboard and manage the data inputs and outputs. This domain is highly valuable in the sense that it can be expanded to include many additional marketable features for the system.
 
@@ -45,6 +47,8 @@ Version | Author | Notes
 
 [State Diagram](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Admin_Domain_Model/Admin%20domain%20state%20diagram.vsdx)  
 
+***  
+
 # Back-End Domain    
 This domain covers the functions that happen behind the scenes. It sets up web pages and serves as a communication point between the Database and Front-End display. All the work that is necessary for keeping things running goes here.
 
@@ -56,6 +60,8 @@ Version | Author | Notes
 1.0|	Karanjit|	Proofread  
 
 [Design](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Backend_Domain_Model/BackendDesign.vsdx)
+
+***  
 
 #Database Domain    
 The Database contains all the information we need to store for the scoreboard, this domain includes the setup, manipulation and linking of the database.
@@ -70,6 +76,8 @@ Version | Author | Notes
 1.0|	Karanjit|	Added attribute types  
 
 [Design](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Database_Domain_Model/Minimum_Database_Design.vsdx)
+
+***
 
 #Leaderboard Domain    
 This domain is the core visual part of the system, this handles everything that the spectator user sees and what the markers and admins are modifying. The scoreboard itself, which should display in "Real-Time" and inform the users how the competition is proceeding.
@@ -99,6 +107,8 @@ Version | Author | Notes
 
 [State Diagram](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Leaderboard_Domain_Model/Leaderboard%20state%20diagram.vsdx)  
 
+***
+
 # Login Domain  
 The Login domain contains the functions for directing users to the correct pages and keeping administrative users' connection secure.
 
@@ -120,6 +130,8 @@ Version | Author | Notes
 1.0|	Alex	|Proofread and additions  
 
 [Sequence Diagram](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Login_Domain_Model/Login%20Domain%20_sequence%20Diagram.vsdx)  
+
+***
   
 # Marker Domain  
 This domain is the part of the system that the Mathex markers will use to score the competition. Each marker is generally responsible to 2 teams, they can track these teams using the app and then award correct answers or pass for each question per team.  
@@ -130,7 +142,6 @@ Version | Author | Notes
 0.1|	Vinicius|	Initial draft  
 0.2|	Vinicius|	Updated to fit naming conventions   
 1.0|	Hayley-Belle|	Proofread and edited  
-
 
 [State Diagram](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Markers_Domain_model/Marker_state_diagram.vsdx)   
 

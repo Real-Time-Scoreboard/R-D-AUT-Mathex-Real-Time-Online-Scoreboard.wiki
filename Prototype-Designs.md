@@ -54,6 +54,8 @@ B | Password for current admin user - editable.
 C | Privilege for current admin user, can be either admin or marker - editable.  
 D | Left button deletes current admin user when pressed, right button saves and submits form data to the admin user being edited.  
 
+*** 
+
 # Leaderboard Designs
 
 ## Versions  
@@ -104,6 +106,8 @@ B | Team's current points.
 C | Team's current placing.  
 D | List of members, runner specified.  
 E | Number of questions correct, incorrect and passed.  
+
+*** 
 
 # Marker Designs
 

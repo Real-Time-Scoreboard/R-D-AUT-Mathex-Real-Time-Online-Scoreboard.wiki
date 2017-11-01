@@ -1,8 +1,8 @@
 ### Versions  
 
-Author | Changes | Version  
+Version | Changes | Author  
  --- | --- | ---  
-Vini | Quality plan for the project created | 1.0  
+1.0 | Vinicius | Quality plan for the project created  
  	 	 	 	 	 
 ## 1.0 Quality Assurance Plan	
  	 	 	 	 

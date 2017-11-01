@@ -21,7 +21,7 @@ US8.2|	    Team details should include team members | | |
 US8.3|	    Team details should include team score | | |  		
 US8.4|	    Team details should include number of passes | | |  			
 US9|	As an admin, I want to assign teams to a competition so that they can be marked and spectated.|	3	|1	|US6  
-US10|	As an admin, I want to be able to remove a team from a competition so they are no longer part of the competition.	1	1	US9
+US10|	As an admin, I want to be able to remove a team from a competition so they are no longer part of the competition.|	1	|1	|US9  
 US11|	As an admin, I want to be able to start a competition so that the teams can begin competing.|	4	|2|	US5  
 US12|	As an admin, I want to be able to delete a competition so that it can be removed if it is not going to be used any longer.	|2|	1|	US5  
 US13|	As an admin, I want to be able to add privileged users to the system.|	3	|1	|  

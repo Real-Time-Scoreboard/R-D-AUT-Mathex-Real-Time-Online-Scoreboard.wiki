@@ -1,3 +1,14 @@
+## Guide  
+![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/user%20story%20guide.png)  
+## Versions  
+Version | Author(s) | Notes  
+ --- | --- | ---  
+0.1 | Vinicius, Karanjit, Alex & Jin | Created draft list of user stories  
+0.2 | Vinicius | Moved to spreadsheet  
+0.3 | Vinicius | Updated spreadsheet  
+0.4 | Hayley-Belle | Added dependencies  
+1.0 | Hayley-Belle | Added additional stories  
+
 ## Login User Stories
 
 Key | User Story|	Priority |	Schedule|	Dependencies  

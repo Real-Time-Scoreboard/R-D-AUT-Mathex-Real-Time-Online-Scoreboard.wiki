@@ -644,11 +644,11 @@ Our team will be able to present a final version of the feasibility study, and a
 ## Schedule  
 
 Our schedule for building a prototype:  
-Provisional Milestones | Finish  
+Provisional Milestones | Finish   
  --- | ---  
 Stage 0 |28/07/17  
 Plan - design of project model complete	| 28/07/17  
- Stage 1 |11/08/17  
+Stage 1 |11/08/17  
 Framework and Database setup complete|11/08/17  
 Stage 2|25/08/17  
 Website development complete|25/08/17  

@@ -79,7 +79,7 @@ Version | Author | Notes
 
 ***
 
-#Leaderboard Domain    
+# Leaderboard Domain    
 This domain is the core visual part of the system, this handles everything that the spectator user sees and what the markers and admins are modifying. The scoreboard itself, which should display in "Real-Time" and inform the users how the competition is proceeding.
 
 ### Versions  

@@ -1,5 +1,15 @@
 # Admin Designs
 
+## Versions
+
+Version | Author | Notes  
+ --- | --- | ---  
+0.1|	Karanjit	|Draft version of admin prototype.  
+0.2|	Vinicius	|Various edits  
+0.3|	Karanjit	|Various edits  
+1.0|	Hayley-Belle	|Removed redundant tabs from admin prototype design  
+
+
 ### Image 1  
 ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/admin1.PNG)  
 
@@ -46,6 +56,13 @@ D | Left button deletes current admin user when pressed, right button saves and 
 
 # Leaderboard Designs
 
+## Versions  
+
+Version | Author | Notes  
+ --- | --- | ---  
+0.1|	Hayley-Belle|	Initial draft  
+1.0|	Hayley-Belle|	Finished leaderboard version  
+
 ### Image 5  
 ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/leader1.PNG)  
 
@@ -89,6 +106,14 @@ D | List of members, runner specified.
 E | Number of questions correct, incorrect and passed.  
 
 # Marker Designs
+
+## Versions  
+
+Version | Author | Notes  
+ --- | --- | ---  
+0.1|	Vinicius	|Draft version of marker prototype  
+0.2|	Vinicius	|Updated markers design so question and answers are not necessary  
+1.0|	Hayley-Belle	|Spelling corrections  
 
 ### Image 10  
 ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/marker1.PNG)  

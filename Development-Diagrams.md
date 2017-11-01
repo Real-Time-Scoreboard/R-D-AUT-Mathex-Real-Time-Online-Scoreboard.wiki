@@ -63,7 +63,7 @@ Version | Author | Notes
 
 ***  
 
-#Database Domain    
+# Database Domain    
 The Database contains all the information we need to store for the scoreboard, this domain includes the setup, manipulation and linking of the database.
 
 ### Versions  

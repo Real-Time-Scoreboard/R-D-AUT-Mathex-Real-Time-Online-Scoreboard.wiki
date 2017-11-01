@@ -644,26 +644,27 @@ Our team will be able to present a final version of the feasibility study, and a
 ## Schedule  
 
 Our schedule for building a prototype:  
-Provisional Milestones | Finish   
- --- | ---  
-Stage 0 |28/07/17  
-Plan - design of project model complete	| 28/07/17  
-Stage 1 |11/08/17  
-Framework and Database setup complete|11/08/17  
-Stage 2|25/08/17  
-Website development complete|25/08/17  
-Stage 3|22/09/17  
-Website integration with database completed|22/09/17  
-Stage 4|06/10/17  
-Online Real Time Scoreboard implementation complete|06/10/17  
-Stage 5|20/10/17  
-Website UX\UI improvement complete|20/10/17  
-Handover Complete|27/10/17  
-Client feedback|29/09/17  
-Supervisor feedback|20/10/17  
-Poster|3/11/17  
-Reflective Report|3/11/17  
-Portfolio and Final Product|3/11/17  
+
+Provisional Milestones | Finish    
+ --- | ---   
+Stage 0 |28/07/17   
+Plan - design of project model complete	| 28/07/17   
+Stage 1 |11/08/17   
+Framework and Database setup complete | 11/08/17   
+Stage 2 | 25/08/17   
+Website development complete | 25/08/17    
+Stage 3 | 22/09/17   
+Website integration with database completed | 22/09/17   
+Stage 4 | 06/10/17   
+Online Real Time Scoreboard implementation complete | 06/10/17   
+Stage 5 | 20/10/17   
+Website UX\UI improvement complete | 20/10/17   
+Handover Complete | 27/10/17   
+Client feedback | 29/09/17   
+Supervisor feedback | 20/10/17   
+Poster | 3/11/17   
+Reflective Report | 3/11/17   
+Portfolio and Final Product | 3/11/17   
 
 _\*Please see the complete Project plan for further details_  
 

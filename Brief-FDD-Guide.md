@@ -5,7 +5,7 @@
 2.	Assign domain members.  
 3.	Walkthrough each domain.  
 4.	Develop model for each domain (can do 2 at a time).  
-1.	Create relevant diagrams for domain. E.g. Class diagram, sequence diagram, UML etc.  
+a.      Create relevant diagrams for domain. E.g. Class diagram, sequence diagram, UML etc.  
 5.	Review domain models and submit to overall model.  
 
 ## Process 2:  

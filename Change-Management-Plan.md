@@ -1,5 +1,3 @@
-# Change Management Plan
-
 ## Version  
 Version | Author | Notes  
  --- | --- | ---  

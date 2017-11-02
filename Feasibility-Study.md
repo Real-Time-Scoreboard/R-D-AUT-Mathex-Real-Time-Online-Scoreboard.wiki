@@ -678,10 +678,10 @@ Budget is a major issue for this project. After speaking with Gillian Frankcom-B
 
 There is no free way to implement this system due to the following factors:  
 • All potential solutions require purchases of either hardware of software to operate.  
-• Setting up the system on the day requires labour time.  
-• Maintenance of the system requires labour time.  
-• Hardware or software failure will incur fees to replace them. 
-• Technically the development time also costs AUT money, and has already incurred costs within our team.  
+• Setting up the system on the day requires labour time.   
+• Maintenance of the system requires labour time.   
+• Hardware or software failure will incur fees to replace them.  
+• Technically the development time also costs AUT money, and has already incurred costs within our team.   
 
 The project has been assigned $20,000. This amount is an estimation only provided by client.  
 The whole project is expected to surpass the $20,000 budget, considering all potential costs. There may be a case where the costs will be minimized, but at this stage, we cannot make an accurate estimate. Our current estimations already surpass these costs, see Estimated Costs Incurred section in the project proposal for details.  

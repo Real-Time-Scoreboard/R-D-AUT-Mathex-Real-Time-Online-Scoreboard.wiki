@@ -16,7 +16,7 @@ The QAP is to be used by the project management team and stakeholders, both as a
 
 * Documents completed must be completed to a comprehensive and authentic standard that satisfies the Project Team and can be understood by the Project Sponsor.  
 * Team members must comply with the AUT Student Behaviour Policy.  
-* Team members must comply with the [PMI Code of Ethics and Professional Conduct Link.](https://www.pmi.org/about/ethics/code)  
+* Team members must comply with the [PMI Code of Ethics and Professional Conduct.](https://www.pmi.org/about/ethics/code)  
 * Coding standards - To be produced when project evaluation (Feasibility study) us completed.  
 * Test Standards – To be followed as described in the project approach.  
  

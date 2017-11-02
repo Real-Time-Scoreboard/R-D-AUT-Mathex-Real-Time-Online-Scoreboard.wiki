@@ -13,7 +13,7 @@ We were able to reach a list of [User Stories](https://github.com/Hayley-Belle/R
 
 ## Research Recommendations vs. Prototype  
 
-After we presented our proposal, Akshay (our acting supervisor) provided us with feedback and recommendations for research areas for creating a product and feasibility study [found here](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/Proposal%20Feedback.pdf).  
+After we presented our proposal, Akshay (our acting supervisor) provided us with feedback and recommendations for research areas for creating a product and feasibility study [found here](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/Proposal%20Feedback.pdf).  
 
 Our feasibility study reflects these recommendations, as we researched many of the items listed to come to our final conclusion. However in the creation of our prototype we used XXAMP, php, html, AJAX and postgresql. And the prototype runs off of any PC that has the correct setup.   
 

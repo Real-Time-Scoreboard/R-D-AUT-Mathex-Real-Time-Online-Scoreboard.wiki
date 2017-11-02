@@ -43,6 +43,8 @@ We chose to do 1 week iterations, 5 days of development and 2 days of revision. 
 We were not able to keep to this schedule, as our team had commitments outside of the Research and Development paper. The burndown chat below shows the revised plan compared with our actual progress. 
 We are not particularly proud of leaving things so late, however there was an upside to this.
 
-We spent extra time on the domain models, as we knew these were important and we wanted to get these right. The project goes beyond the prototype we have created, the documentation is paramount to its purpose. 
+We spent extra time on the domain models, as we knew these were important and we wanted to get these right. The project goes beyond the prototype we have created, the documentation is paramount to continuing the project - which we knew could not be fully completed and implemented in the 8 months we had to work on it.  
+
+The detailed models and documentation allows a future team to continue work on the system so that they can reach a point where the project is viable to both the client and Mathex. 
 
 ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/burndown.PNG)  

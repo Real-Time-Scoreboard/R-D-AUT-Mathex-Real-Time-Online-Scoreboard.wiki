@@ -576,7 +576,7 @@ Our team has endeavoured to provide ample documentation to support any other col
 
 # References  
 
-Abrahamsson, P., Salo, O., Ronkainen, J., & Warsta, J. (2002). Agile software development methods: _Review and analysis. _ Espoo, Finland: VTT Publications.   
+Abrahamsson, P., Salo, O., Ronkainen, J., & Warsta, J. (2002). Agile software development methods: _Review and analysis._ Espoo, Finland: VTT Publications.   
 
 Buchan, J. (2016). _Lean Thinking and Kanban_ [PowerPoint slides] Software Engineering 	ENSE701. Retrieved from Auckland University of Technology Blackboard website:  https://blackboard.aut.ac.nz/   
 

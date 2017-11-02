@@ -45,4 +45,4 @@ For the purposes of marking, the following headings are the sections desired in 
 
 [Plan](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Quality-Assurance-Plan)  
 [Tracking - Issues revised](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/projects)  
-https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/projects
+https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/projects)

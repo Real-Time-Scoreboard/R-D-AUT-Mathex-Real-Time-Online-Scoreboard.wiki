@@ -23,39 +23,37 @@ Version	|Author(s)|	Notes
 
 
 ## Table of Contents  
-- **I.    Terms of Reference**  
-- Project Objective  
-- Project Opportunity  
-- **II.    Rationale**  
- - Rationale for the Project  
-- **III.    Scope and Objectives**   
-- Project Scope  
-- Project Objectives  
-- Stakeholders  
-- **IV.    Project Approach**  
-- Methodology  
-- Methodology Rationale  
-- Communications Management Plan  
-- **V.    Project Plan**  
-- Work Breakdown Structure  
-- Provisional Miestone Plan  
-- Network Diagram  
-- Gantt Chart  
-- Justification   
-- Project Phases  
-- Risk Management Plan  
-- **VI.    Skills and Knowledge Involved**  
-- Skill Matrix  
-- **VII.    Estimated Cost**  
-- **VIII. Conclusion and Recommendation**  
-- **VIII.    Disclaimer**  
-- **IX.    References**  
-- **X.    Appendix**  
-- Appendix A  
-- Appendix B  
-- Appendix C  
-- Appendix D  
-- Team Agreement  
+1. **[Terms of Reference](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#terms-of-reference)**  
+1.1 [Project Objective](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-objective)  
+1.2 [Project Opportunity](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-opportunity)  
+2. **[Rationale](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#rationale)**     
+3. **[Scope and Objectives](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#scope-and-objectives)**   
+3.1 [Project Scope](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-scope)   
+3.2 [Project Objectives](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-objectives)    
+3.3 [Stakeholders](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#stakeholders)    
+4. **[Project Approach](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-approach)**    
+4.1 [Methodology](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#methodology)   
+4.2 [Methodology Rationale](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#methodology-rationale)   
+4.3 [Communications Management Plan](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#communications-management-plan)    
+5. **[Project Plan](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-plan)**  
+5.1 [Work Breakdown Structure](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#work-breakdown-structure)    
+5.2 [Provisional Milestone Plan](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#provisional-milestone-plan)    
+5.3 [Network Diagram](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#network-diagram)    
+5.4 [Gantt Chart](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#gantt-chart)   
+5.5 [Justification](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#justification)  
+5.6 [Project Phases](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#project-phases)   
+5.7 [Risk Management Plan](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#risk-management-plan)  
+6. **[Skills and Knowledge Involved](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#skills-and-knowledge-involved)**   
+7. **[Estimated Cost](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#estimated-cost)**  
+8. **[Conclusion and Recommendations](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#conclusion-and-recommendations)**  
+9. **[Disclaimer](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#disclaimer)**  
+10. **[References](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#references)**  
+11. **[Appendix](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#appendix)**  
+11.1 [Appendix A](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#appendix-a)  
+11.2 [Appendix B](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#appendix-b)  
+11.3 [Appendix C](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#appendix-c)  
+11.4 [Appendix D](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#appendix-d)  
+11.5 [Team Agreement](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Proposal#team-agreement)  
 
  
 # Terms of Reference
@@ -526,7 +524,7 @@ Total Costs |	$58,500 |$8,775 |$4,260 |$639 |	$20,000 |$82,124
 •	There are 30 weeks total for this project.  
 •	Training costs are not included for now. This will be evaluated and added in a future revision.  
 
-# Conclusion and Recommendation  
+# Conclusion and Recommendations  
 As an amendment to this proposal, having completed the project objectives, this section aims to cover the next recommended steps of the project and the findings from the completion of the objectives. 
 
 The feasibility study outlines some risks and recommendations [(found here)](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Feasibility-Study#risk-and-recommendations) as well as a following conclusion. During the project hand-over, the client also expressed some additional features that he would like to see in a future version of the project.

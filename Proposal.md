@@ -19,6 +19,7 @@ Version	|Author(s)|	Notes
 1.1	|Hayley-Belle	|Various Edits  
 1.2	|Hayley-Belle, Vinicius & Karanjit |	Changes made based on recommendations  
 2.0	|Karanjit |	Final compilation of edits  
+3.0  | Hayley-Belle | Adding recommendations for project hand-over  
 
 
 ## Table of Contents  
@@ -46,6 +47,7 @@ Version	|Author(s)|	Notes
 - **VI.    Skills and Knowledge Involved**  
 - Skill Matrix  
 - **VII.    Estimated Cost**  
+- **VIII. Conclusion and Recommendation  
 - **VIII.    Disclaimer**  
 - **IX.    References**  
 - **X.    Appendix**  
@@ -524,6 +526,52 @@ Total Costs |	$58,500 |$8,775 |$4,260 |$639 |	$20,000 |$82,124
 •	There are 30 weeks total for this project.  
 •	Training costs are not included for now. This will be evaluated and added in a future revision.  
 
+# Conclusion and Recommendation  
+As an amendment to this proposal, having completed the project objectives, this section aims to cover the next recommended steps of the project and the findings from the completion of the objectives. 
+
+The feasibility study outlines some risks and recommendations [(found here)](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/wiki/Feasibility-Study#risk-and-recommendations) as well as a following conclusion. During the project hand-over, the client also expressed some additional features that he would like to see in a future version of the project.
+
+### Client Recommendations  
+
+**Fool-proof Design**
+The system's current design already has several error-handling features to prevent the user from making mistakes. Such as not being able to add the same team to a competition twice, or each team needing a unique initial code, and confirmation pop-ups when putting in a score. Any future additions to the system should continue error-handling in this fashion, and the system should be thoroughly tested, by using it like a 'fool' would.  
+
+**Leading Team should be more obvious**  
+Currently, the system shows the leading team at the top of the leaderboard. However, the fact that this team is in the leader may not be obvious to a new user. The client suggested that the team in first place should have an indicator, like "Leader" or "1st".  
+
+**List of Questions for Marker**  
+The current pen and paper system for the competition involves the marker filling in a table that has question numbers and a blank area for marking them correctly. Our system does not currently show a list of question numbers, but rather, the current question number. The client asked that the Marker section has a left-anchored bar that displays the list of questions and whether they have been marked as correct or passed.   
+
+**Timestamps**  
+The client would like the time that a question was marked to be stored. Implementing this would involve creating another table for questions. The client believed that the more data that can be collected about the competition the better, in that sense there are a broader range of functions that could be implemented. As an example, having the timestamps for questions could potentially help Mathex organisers identify whether questions are too easy or too difficult to complete in the allotted time for the competition.  
+
+**Incorrect Answers**  
+The client would like "Incorrect" to be an option for markers, so that each time a runner arrives, an action must be taken. This can help avoid confusion for how the system works, and the data from this may benefit the organisers.  
+
+**Comparing Results**  
+This client would like to see a final result that compares the scores of each team. This feature would be most useful with the two previous features, to aid in tie-breaks.  It may also be interesting information for spectators and educators to see how well the teams performed compared to one-another during the competition.  
+
+**Hardware Implementation is a must**  
+Despite our recommendation in the feasibility study, the client wants this system to be run on hardware, rather than a cloud-based solution. So this is the direction the project must take.  
+
+### Team Recommendations  
+
+**Add Value for Mathex**  
+Communication with Gillian Frankcom-Burgess revealed that AMA is a non-profit organisation, and the Mathex competition is a free event, and as a main stakeholder in the system it is up to them to approve its implementation (2017). However, as we have learned, they do not have money to spare to implement a new system, to replace one that already works for them. Besides locating a benefactor to solve this, another way would be to add additional features that are invaluable to Mathex. As an example, currently Mathex relies on emails to set up the competition, then an organiser manually inputs registered teams into a spreadsheet. Instead, a registration page made up of a form with required fields could be built, which could directly link to the database. This supports the current pen and paper system and also ensures that registrants provide all of the necessary information. A redefinition of the project's scope will mean that a new proposal and feasibility study should be conducted.  
+
+**Hardware and Networking experts needed**  
+This project was undertaken by exclusively Software Development and Computer Science majoring students, however there was a significant need of networking and hardware knowledge. While we have the capacity to research these items ourselves, better results will be yielded from students or professionals who have an invested interest in these areas of expertise. It is imperative that these experts are part of any future team involved with the system.  
+
+**Stress-test the System and create a benchmark**  
+The system will have a significant amount of concurrent users, so to avoid overloading the system it needs to be stress-tested to see how well it handles this. The future team can set a benchmark by testing different hardware to find a cost effective and stable solution.  
+
+**Design modularly**  
+Currently, parts of the system can function on their own with manual inputs. Any future features should follow this, as a Real-Time scoreboard web app, this system is unique and marketable. This scoreboard system is valuable to more than just Mathex, and small design changes means it could be implemented for any competition that can utilise a real-time scoreboard.  
+
+### Conclusion
+
+In summary, there are many things to consider for the continuation of this project. The current prototype serves as a good foundation for the direction that the client wants to take, and feedback should be continuously gathered from him during the project's lifetime. Additionally, the involvement of other stakeholders is key to the project's success, so design feedback from organisers and staff and Mathex and AMA should also be gathered. 
+Our team has endeavoured to provide ample documentation to support any other collaborators, so it is crucial that all documentation is read carefully and absorbed.  
  
 # Disclaimer
  Please refer to appendix D  

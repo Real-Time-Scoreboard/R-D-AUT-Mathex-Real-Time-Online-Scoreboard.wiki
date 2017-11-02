@@ -260,7 +260,7 @@ This development methodology not clearly state practices for communication and r
 
 Due to being a small team and each having several other commitments during the project, we have also elected to adopt some development processes from Kanban. Time management is a huge factor, and FDD lacks control over workload amounts, and methods for a clear, visual workflow. As a team, we will set a realistic limit to features in progress and track this progress on a Kanban board in GitHub. This should aid us in avoiding; building features we do not need, designing more features than we can code, writing more code than we can test and testing more code than we can deploy (J. Buchan, personal communication, April, 2016).  
 
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/SDLC.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/SDLC.png)
 
 Software Development Life-Cycle support (Abrahamsson et al., 2002). See below for header definitions.
 
@@ -275,11 +275,11 @@ Requirements Specification: The business requirements are gathered from stakehol
 **System in Use:** After testing the product is deployed and maintained, bug fixes and required changes are addressed.  
 (What are the Software Development Life Cycle (SDLC) phases?, n.d.).
 
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/FDDProcess.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/FDDProcess.png)
 
 Processes of FDD (Palmer & Felsing, 2002) 
   
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/DnBProcess.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/DnBProcess.png)
 
 Design and Build by feature processes of FDD. (Abrahamsson et al., 2002) 
 
@@ -584,17 +584,17 @@ _What are the Software Development Life Cycle (SDLC) phases?_ (n.d.). Retrieved 
 # Appendix
 ## Appendix A
  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_1.png)
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_2.png)
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_3.png)
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_4.png)
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixA_5.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/appendixA_1.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixA_2.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixA_3.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixA_4.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixA_5.png)
  
 ## Appendix B
  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixB_1.png)
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixB_2.png)
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Proposal/AppendixB_3.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixB_1.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixB_2.png)
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Proposal%20documents/AppendixB_3.png)
 
 
  

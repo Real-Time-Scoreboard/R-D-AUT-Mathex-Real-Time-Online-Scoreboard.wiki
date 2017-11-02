@@ -15,9 +15,9 @@ Version	|Author(s)|	Notes
 0.9	|Hayley-Belle	|Project Approach finalized  
 0.10	|Karanjit	|Addition of Quality management plan  
 0.11	|Jin	|Communications management plan added  
-1.0	|Hayley-Belle, Vinicius |	Project proposal finalized and presented  
+1.0	|Hayley-Belle, Vinicius |	Project proposal finalized and presented  [(Link)](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Proposal/Proposal_v1.0.docx)  
 1.1	|Hayley-Belle	|Various Edits  
-1.2	|Hayley-Belle, Vinicius & Karanjit |	Changes made based on recommendations  
+1.2	|Hayley-Belle, Vinicius & Karanjit |	Changes made based on recommendations  [(Link)](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Proposal/Proposal%20Revised%20V2.1.docx)  
 2.0	|Karanjit |	Final compilation of edits  
 3.0  | Hayley-Belle | Adding recommendations for project hand-over  
 

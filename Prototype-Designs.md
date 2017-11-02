@@ -11,7 +11,7 @@ Version | Author | Notes
 
 
 ### Image 1  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/admin1.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/admin1.PNG)  
 
 Item | Function  
  --- | ---  
@@ -24,7 +24,7 @@ F | List of administrative users, pressing on the name takes user to admin user 
 G | Text box and submit button for adding competitions, pressing takes user to team edit screen (3).  
 
 ### Image 2  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/admin2.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/admin2.PNG)  
 
 Item | Function  
  --- | ---  
@@ -35,7 +35,7 @@ D | List of teams, pressing team initials takes user to team edit screen (3). Re
 E | Drop down box with list of added teams, add button adds selected team to current competition when pressed.  
 
 ### Image 3  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/admin3.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/admin3.PNG)  
 
 Item | Function  
  --- | ---  
@@ -45,7 +45,7 @@ C | Team name - editable.
 D | Button to save and submit form data to the team being edited.  
 
 ### Image 4  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/admin4.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/admin4.PNG)  
 
 Item | Function  
  --- | ---  
@@ -66,7 +66,7 @@ Version | Author | Notes
 1.0|	Hayley-Belle|	Finished leaderboard version  
 
 ### Image 5  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/leader1.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/leader1.PNG)  
 
 Item | Function  
  --- | ---  
@@ -75,7 +75,7 @@ B | Time remaining for current competition.
 C | Details for user to understand functions of each page.  
 
 ### Image 6  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/leader2.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/leader2.PNG)  
 
 Item | Function  
  --- | ---  
@@ -83,7 +83,7 @@ A | Input text box for searching a team, pressing will bring up on-screen keyboa
 B | Drop-down list of all teams in current competition, alphabetical.  
 
 ### Image 7  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/leader3.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/leader3.PNG)  
 
 Item | Function  
  --- | ---  
@@ -93,10 +93,10 @@ C | Current team being tracked - includes name and score info, or displays shown
 D | Changes the graphical display of the competition, can be stacked bars that are lengths depending on scores or list of team names and scores. Can be ordered alphabetically or by score.  
 
 ### Image 8  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/leader4.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/leader4.PNG)  
 
 ### Image 9  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/leader5.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/leader5.PNG)  
 (Details for image  8 when a team is being tracked)  
 
 Item | Function  
@@ -120,7 +120,7 @@ Version | Author | Notes
 1.0|	Hayley-Belle	|Spelling corrections  
 
 ### Image 10  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/marker1.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/marker1.PNG)  
 
 Item | Function  
  --- | ---  
@@ -131,11 +131,11 @@ D | Drop-down list of all teams in current competition, alphabetical.
 E | List of teams being currently tracked for marking.  
 
 ### Image 11  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/marker2.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/marker2.PNG)  
 Alternative design.  
 
 ### Image 12  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/marker3.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/marker3.PNG)  
 
 Item | Function  
  --- | ---  
@@ -146,14 +146,14 @@ D | Undo button, marker should press this if they made a mistake for the last qu
 E | Pass button, marker should press this if current team wants to pass the current question.   
 
 ### Image 13  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/marker4.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/marker4.PNG)  
 
 Item | Function  
  --- | ---  
 A | Pop-up when a marker presses any of the buttons at the button (text changes respectively).  
 
 ### Image 14  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Prototype_Screenshots_Portfolio/admin1.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Prototype_Screenshots_Portfolio/marker5.PNG)  
 Alternative design.  
 
 Item | Function  

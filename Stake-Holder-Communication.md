@@ -20,7 +20,7 @@
 - This project has potential to promote mathematics and AUT to the people attending the MATHEX events.    
 - After the meeting, we had a brief discussion regarding what we should focus on individually and as a team. Getting as much of the proposal done is what everyone will be working on.   
 
-## Mathex Judge Meeting - July 21, 2017
+## Mathex Judge Meeting - July 21, 2017  
 **Attended by:**  
 - Gillian Frankcom-Burgess   
 - Vinicius Alves Ferreira  
@@ -60,7 +60,7 @@
 **Attended by:**  
 
 - Dr. Robin Hankin  
-- Ashkay Raj Gollahalli  
+- Akshay Raj Gollahalli  
 - Hayley-Belle Cleverdon   
 - Vinicius Alves Ferreira  
 - Karanjit Gahunia  
@@ -120,3 +120,30 @@ Client wants to know "What IS feasible" if his original idea isn't feasible.
 - **Should have some sort of way of letting all the trackers know their tracked team has scored**  
 - System processes could be made for more general usage  
 - Overall reaction for the meeting seems to be positive  
+
+***
+
+## Client Meeting - November 2nd, 2017  
+
+**Attended by:**  
+
+- Dr. Robin Hankin  
+- Ashkay Raj Gollahalli  
+- Hayley-Belle Cleverdon  
+- Vinicius Alves Ferreira  
+- Karanjit Gahunia  
+- Seung-Kyu Jin  
+- Alex Lu  
+
+### Meeting Notes:  
+
+- The client had looked at the repository and wanted to know more about file types - in particular php and the database.  
+- It would be best if we had an index page for this so that it is less confusing to navigate to the prototype.  
+- We showed him all parts of the prototype and he was very impressed with our work.  
+- He gave us a few notes for things he'd like to see, so we can add them to our recommendations:  
+- Wants the top team to show as a 'leader' so its made more obvious.  
+- Wants to see a list of questions and how they were answered for the marker interface.  
+- Wants to see something at the end of the competition that makes it easier to figure out who has won. Number of passes, incorrect answers etc.  
+- Wants to record a timestamp of when questions were answered (involves adding another table).  
+- Add a button for marking an answer as incorrect, so that an action is always taken when a runner arrives to be marked.  
+- A couple more staff that are involved with AMA also sighted the system and liked the idea.  

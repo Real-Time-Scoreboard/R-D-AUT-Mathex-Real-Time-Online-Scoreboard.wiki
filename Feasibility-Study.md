@@ -115,10 +115,10 @@ The Auckland MATHEX events are held at the ASB Stadium in Kohimarama. The main g
 _**Unused Seating Section**_  
 The layout of MATHEX competitions at ASB Stadium can be seen in figure 1. In previous years, the seating section behind the markers has been completely closed off (figure 2). This is to prevent spectators from cheating by seeing the answer sheets that the markers have. However, in recent years, higher rows of seating have been opened due to high attendance at these events.  
  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_fig1.png)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_fig1.png)  
 _Figure 1. MATHEX competition layout at ASB Stadium_
  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_fig2.jpg)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_fig2.jpg)  
 _Figure 2. Unused seating section during MATHEX_
 
 
@@ -128,7 +128,7 @@ _**Overview**_
 
 There are 2 Wi-Fi networks installed in the main gym area of ASB Stadium. The first network belongs to the stadium itself whereas the second network belongs to Selwyn College. Both networks have one access point each installed in the main gym (figure 3). According to Mr Tomlinson, both networks can potentially cover the entire main gym area.  
  
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_fig3.png)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_fig3.png)  
 _Figure 3. Location of Access Points in the main gym_
 
 
@@ -140,7 +140,7 @@ _**Selwyn College network**_
 
 The Selwyn College network is a fibre internet network. There is one access point installed in the main gym area (figure 4). Permission to utilise the network would have to be requested from the Maths department of Selwyn College. There is no speed test data for this network.  
 
- ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_fig4.jpg)  
+ ![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_fig4.jpg)  
 _Figure 4. Access Point for the Selwyn College Wi-Fi network_
 
 ### Existing Equipment
@@ -149,7 +149,7 @@ _**Scoreboard Display**_
 
 There is no projector screen or other type of display installed in the main gym area. However, there is plenty of space to install a temporary screen and projector for a big scoreboard display. Mr Tomlinson recommends using a space in the unused seating section (figure 5) as it has been used in the past for similar uses. This location would be visible from most spots for spectators as well as competitors in the MATHEX competitions.  
 
- ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_fig5.jpg)  
+ ![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_fig5.jpg)  
 _Figure 5. Recommended location for display_
 
 _**Network and Server Equipment**_  
@@ -192,7 +192,7 @@ The application server would be responsible for handling requests from the user 
  The database is responsible for managing and storing all data of the application, and serving it back to the application server when requested.  
  
   
- ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_fig6.png)  
+ ![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_fig6.png)  
 _Figure 6. Discussed Framework_
  
 ## Solution 2  
@@ -936,4 +936,4 @@ Process of storing data into a cache.
  
 # MATHEX Competition Flow
 
- ![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Feasibility_Study/feas_comp.jpg)  
+ ![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Feasbility%20Study%20documents/feas_comp.jpg)  

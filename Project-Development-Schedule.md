@@ -25,7 +25,7 @@ Portfolio and Final Product | 3/11/17
 
 However, the domain models took longer than we had planned to complete. The main factors of this delay were time management and lack of expertise.  
 
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/Domain%20assignment.png)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/Domain%20assignment.png)  
 
 Hayley-Belle, the Chief Architect assigned the team members to 3 domains, where they would each lead at least one of them. 
 We managed to stick to the assignments for creating the domain models for the most part - however we started these later and they took longer to complete than we anticipated and planned.  
@@ -36,7 +36,7 @@ The models were near completion (before full revision) in the final week of Sept
 Due to this change in schedule, we needed to set time to finish development, involving milestones and times for iteration. 
 We chose to do 1 week iterations, 5 days of development and 2 days of revision. We would be finished with a couple weeks before hand-in to get feedback from the client and complete all required documentation.  
 
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/plan.png)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/plan.png)  
 
 ## Actual Schedule  
 
@@ -47,4 +47,4 @@ We spent extra time on the domain models, as we knew these were important and we
 
 The detailed models and documentation allows a future team to continue work on the system so that they can reach a point where the project is viable to both the client and Mathex. 
 
-![](https://github.com/Hayley-Belle/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/Development/DomainsModel/burndown.PNG)  
+![](https://github.com/Real-Time-Scoreboard/R-D-AUT-Mathex-Real-Time-Online-Scoreboard/blob/master/Supporting%20Documentation%20and%20Images/Development%20documents/burndown.PNG)  

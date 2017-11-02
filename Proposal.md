@@ -47,7 +47,7 @@ Version	|Author(s)|	Notes
 - **VI.    Skills and Knowledge Involved**  
 - Skill Matrix  
 - **VII.    Estimated Cost**  
-- **VIII. Conclusion and Recommendation  
+- **VIII. Conclusion and Recommendation**  
 - **VIII.    Disclaimer**  
 - **IX.    References**  
 - **X.    Appendix**  
